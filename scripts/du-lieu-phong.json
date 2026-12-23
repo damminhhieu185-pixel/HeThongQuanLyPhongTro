@@ -1,0 +1,3779 @@
+{
+ "toaNha": [
+  {
+   "ma": "SGA",
+   "ten": "Sunrise Riverside Bình Thạnh",
+   "thanhPho": "Thành phố Hồ Chí Minh",
+   "khuVuc": "Bình Thạnh",
+   "soNha": "215",
+   "duong": "Xô Viết Nghệ Tĩnh",
+   "soTang": 4,
+   "phongMoiTang": 6,
+   "soPhong": 24
+  },
+  {
+   "ma": "SGB",
+   "ten": "Green House Thủ Đức",
+   "thanhPho": "Thành phố Hồ Chí Minh",
+   "khuVuc": "Thủ Đức",
+   "soNha": "88",
+   "duong": "Võ Văn Ngân",
+   "soTang": 4,
+   "phongMoiTang": 6,
+   "soPhong": 24
+  },
+  {
+   "ma": "SGC",
+   "ten": "Garden Residence Quận 7",
+   "thanhPho": "Thành phố Hồ Chí Minh",
+   "khuVuc": "Quận 7",
+   "soNha": "402",
+   "duong": "Nguyễn Văn Linh",
+   "soTang": 3,
+   "phongMoiTang": 6,
+   "soPhong": 18
+  },
+  {
+   "ma": "SGD",
+   "ten": "Home Plus Tân Bình",
+   "thanhPho": "Thành phố Hồ Chí Minh",
+   "khuVuc": "Tân Bình",
+   "soNha": "156",
+   "duong": "Cộng Hòa",
+   "soTang": 2,
+   "phongMoiTang": 6,
+   "soPhong": 12
+  },
+  {
+   "ma": "HNA",
+   "ten": "Skyline Cầu Giấy",
+   "thanhPho": "Thành phố Hà Nội",
+   "khuVuc": "Cầu Giấy",
+   "soNha": "72",
+   "duong": "Trần Duy Hưng",
+   "soTang": 3,
+   "phongMoiTang": 6,
+   "soPhong": 18
+  },
+  {
+   "ma": "HNB",
+   "ten": "Hanoi Central Thanh Xuân",
+   "thanhPho": "Thành phố Hà Nội",
+   "khuVuc": "Thanh Xuân",
+   "soNha": "19",
+   "duong": "Nguyễn Trãi",
+   "soTang": 3,
+   "phongMoiTang": 6,
+   "soPhong": 18
+  },
+  {
+   "ma": "HNC",
+   "ten": "Lotus Home Hà Đông",
+   "thanhPho": "Thành phố Hà Nội",
+   "khuVuc": "Hà Đông",
+   "soNha": "305",
+   "duong": "Quang Trung",
+   "soTang": 2,
+   "phongMoiTang": 5,
+   "soPhong": 10
+  },
+  {
+   "ma": "DNA",
+   "ten": "Blue Wave Hải Châu",
+   "thanhPho": "Thành phố Đà Nẵng",
+   "khuVuc": "Hải Châu",
+   "soNha": "128",
+   "duong": "Nguyễn Văn Linh",
+   "soTang": 4,
+   "phongMoiTang": 5,
+   "soPhong": 20
+  },
+  {
+   "ma": "DNB",
+   "ten": "Sea View Sơn Trà",
+   "thanhPho": "Thành phố Đà Nẵng",
+   "khuVuc": "Sơn Trà",
+   "soNha": "56",
+   "duong": "Võ Nguyên Giáp",
+   "soTang": 3,
+   "phongMoiTang": 6,
+   "soPhong": 18
+  },
+  {
+   "ma": "DNC",
+   "ten": "Marble Mountain Home",
+   "thanhPho": "Thành phố Đà Nẵng",
+   "khuVuc": "Ngũ Hành Sơn",
+   "soNha": "34",
+   "duong": "Lê Văn Hiến",
+   "soTang": 3,
+   "phongMoiTang": 4,
+   "soPhong": 12
+  },
+  {
+   "ma": "HPA",
+   "ten": "Port City Lê Chân",
+   "thanhPho": "Thành phố Hải Phòng",
+   "khuVuc": "Lê Chân",
+   "soNha": "97",
+   "duong": "Tô Hiệu",
+   "soTang": 2,
+   "phongMoiTang": 7,
+   "soPhong": 14
+  },
+  {
+   "ma": "CTA",
+   "ten": "Mekong Riverside Ninh Kiều",
+   "thanhPho": "Thành phố Cần Thơ",
+   "khuVuc": "Ninh Kiều",
+   "soNha": "210",
+   "duong": "3 Tháng 2",
+   "soTang": 3,
+   "phongMoiTang": 4,
+   "soPhong": 12
+  }
+ ],
+ "phong": [
+  {
+   "maPhong": "SGA101",
+   "tang": 1,
+   "dienTich": 33,
+   "giaThue": 5050000,
+   "tienCoc": 10100000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "tuquanao",
+    "dieuhoa",
+    "tulanh",
+    "ghe",
+    "tivi"
+   ],
+   "moTa": "Phòng trọ SGA101 tầng 1, rộng 33m², cửa sổ hướng Tây Bắc, khu vệ sinh khép kín. Thuộc tòa Sunrise Riverside Bình Thạnh, 215 Xô Viết Nghệ Tĩnh, Bình Thạnh, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGA"
+  },
+  {
+   "maPhong": "SGA102",
+   "tang": 1,
+   "dienTich": 29,
+   "giaThue": 5000000,
+   "tienCoc": 10000000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "dieuhoa",
+    "tulanh",
+    "ghe",
+    "bep",
+    "noi",
+    "chen"
+   ],
+   "moTa": "Căn phòng SGA102 tầng 1, rộng 29m², cửa sổ hướng Nam, thoáng mát, nhiều ánh sáng tự nhiên, gần cổng, tiện dắt xe. Thuộc tòa Sunrise Riverside Bình Thạnh, 215 Xô Viết Nghệ Tĩnh, Bình Thạnh, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGA"
+  },
+  {
+   "maPhong": "SGA103",
+   "tang": 1,
+   "dienTich": 37,
+   "giaThue": 5750000,
+   "tienCoc": 11500000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "tuquanao",
+    "dieuhoa",
+    "tivi"
+   ],
+   "moTa": "Phòng trọ SGA103 tầng 1, rộng 37m², cửa sổ hướng Đông, thoáng mát, nhiều ánh sáng tự nhiên, gần cổng, tiện dắt xe. Thuộc tòa Sunrise Riverside Bình Thạnh, 215 Xô Viết Nghệ Tĩnh, Bình Thạnh, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGA"
+  },
+  {
+   "maPhong": "SGA104",
+   "tang": 1,
+   "dienTich": 23,
+   "giaThue": 3850000,
+   "tienCoc": 3850000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "tulanh",
+    "tivi"
+   ],
+   "moTa": "Phòng SGA104 tầng 1, rộng 23m², cửa sổ hướng Tây, gần cổng, tiện dắt xe. Thuộc tòa Sunrise Riverside Bình Thạnh, 215 Xô Viết Nghệ Tĩnh, Bình Thạnh, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGA"
+  },
+  {
+   "maPhong": "SGA105",
+   "tang": 1,
+   "dienTich": 23,
+   "giaThue": 3750000,
+   "tienCoc": 3750000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "tuquanao",
+    "dieuhoa",
+    "tivi"
+   ],
+   "moTa": "Phòng SGA105 tầng 1, rộng 23m², cửa sổ hướng Đông, có ban công riêng, gần cổng, tiện dắt xe. Thuộc tòa Sunrise Riverside Bình Thạnh, 215 Xô Viết Nghệ Tĩnh, Bình Thạnh, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGA"
+  },
+  {
+   "maPhong": "SGA106",
+   "tang": 1,
+   "dienTich": 28,
+   "giaThue": 4550000,
+   "tienCoc": 4550000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa"
+   ],
+   "moTa": "Căn phòng SGA106 tầng 1, rộng 28m², cửa sổ hướng Đông Bắc. Thuộc tòa Sunrise Riverside Bình Thạnh, 215 Xô Viết Nghệ Tĩnh, Bình Thạnh, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGA"
+  },
+  {
+   "maPhong": "SGA201",
+   "tang": 2,
+   "dienTich": 34,
+   "giaThue": 6150000,
+   "tienCoc": 6150000,
+   "soNguoiToiDa": 4,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "tuquanao",
+    "dieuhoa",
+    "tulanh",
+    "ghe",
+    "bep",
+    "chen",
+    "bat"
+   ],
+   "moTa": "Phòng SGA201 tầng 2, rộng 34m², cửa sổ hướng Đông, thoáng mát, nhiều ánh sáng tự nhiên, khu vệ sinh khép kín. Thuộc tòa Sunrise Riverside Bình Thạnh, 215 Xô Viết Nghệ Tĩnh, Bình Thạnh, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGA"
+  },
+  {
+   "maPhong": "SGA202",
+   "tang": 2,
+   "dienTich": 24,
+   "giaThue": 3600000,
+   "tienCoc": 7200000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "tulanh",
+    "maygiat"
+   ],
+   "moTa": "Căn phòng SGA202 tầng 2, rộng 24m², cửa sổ hướng Nam. Thuộc tòa Sunrise Riverside Bình Thạnh, 215 Xô Viết Nghệ Tĩnh, Bình Thạnh, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGA"
+  },
+  {
+   "maPhong": "SGA203",
+   "tang": 2,
+   "dienTich": 28,
+   "giaThue": 4100000,
+   "tienCoc": 8200000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "tulanh",
+    "bep",
+    "chen"
+   ],
+   "moTa": "Căn phòng SGA203 tầng 2, rộng 28m², cửa sổ hướng Bắc, có ban công riêng. Thuộc tòa Sunrise Riverside Bình Thạnh, 215 Xô Viết Nghệ Tĩnh, Bình Thạnh, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGA"
+  },
+  {
+   "maPhong": "SGA204",
+   "tang": 2,
+   "dienTich": 35,
+   "giaThue": 5600000,
+   "tienCoc": 5600000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "tulanh",
+    "bep",
+    "noi",
+    "bat"
+   ],
+   "moTa": "Phòng SGA204 tầng 2, rộng 35m², cửa sổ hướng Đông. Thuộc tòa Sunrise Riverside Bình Thạnh, 215 Xô Viết Nghệ Tĩnh, Bình Thạnh, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGA"
+  },
+  {
+   "maPhong": "SGA205",
+   "tang": 2,
+   "dienTich": 25,
+   "giaThue": 4100000,
+   "tienCoc": 4100000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "dieuhoa",
+    "banlamviec",
+    "tivi",
+    "bep",
+    "noi",
+    "bat"
+   ],
+   "moTa": "Phòng trọ SGA205 tầng 2, rộng 25m², cửa sổ hướng Tây Nam, thoáng mát, nhiều ánh sáng tự nhiên. Thuộc tòa Sunrise Riverside Bình Thạnh, 215 Xô Viết Nghệ Tĩnh, Bình Thạnh, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGA"
+  },
+  {
+   "maPhong": "SGA206",
+   "tang": 2,
+   "dienTich": 22,
+   "giaThue": 3800000,
+   "tienCoc": 3800000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "tulanh",
+    "banlamviec"
+   ],
+   "moTa": "Phòng trọ SGA206 tầng 2, rộng 22m², cửa sổ hướng Tây, có gác lửng. Thuộc tòa Sunrise Riverside Bình Thạnh, 215 Xô Viết Nghệ Tĩnh, Bình Thạnh, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGA"
+  },
+  {
+   "maPhong": "SGA301",
+   "tang": 3,
+   "dienTich": 32,
+   "giaThue": 4800000,
+   "tienCoc": 4800000,
+   "soNguoiToiDa": 4,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tulanh",
+    "tivi",
+    "bep",
+    "noi",
+    "chen"
+   ],
+   "moTa": "Căn phòng SGA301 tầng 3, rộng 32m², cửa sổ hướng Bắc, thoáng mát, nhiều ánh sáng tự nhiên. Thuộc tòa Sunrise Riverside Bình Thạnh, 215 Xô Viết Nghệ Tĩnh, Bình Thạnh, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGA"
+  },
+  {
+   "maPhong": "SGA302",
+   "tang": 3,
+   "dienTich": 26,
+   "giaThue": 4250000,
+   "tienCoc": 4250000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "giuong",
+    "tuquanao",
+    "tivi",
+    "bep",
+    "noi",
+    "bat"
+   ],
+   "moTa": "Căn phòng SGA302 tầng 3, rộng 26m², cửa sổ hướng Nam. Thuộc tòa Sunrise Riverside Bình Thạnh, 215 Xô Viết Nghệ Tĩnh, Bình Thạnh, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGA"
+  },
+  {
+   "maPhong": "SGA303",
+   "tang": 3,
+   "dienTich": 23,
+   "giaThue": 3950000,
+   "tienCoc": 3950000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa"
+   ],
+   "moTa": "Căn phòng SGA303 tầng 3, rộng 23m², cửa sổ hướng Tây Nam, thoáng mát, nhiều ánh sáng tự nhiên, khu vệ sinh khép kín. Thuộc tòa Sunrise Riverside Bình Thạnh, 215 Xô Viết Nghệ Tĩnh, Bình Thạnh, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGA"
+  },
+  {
+   "maPhong": "SGA304",
+   "tang": 3,
+   "dienTich": 38,
+   "giaThue": 5900000,
+   "tienCoc": 5900000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tulanh",
+    "tivi"
+   ],
+   "moTa": "Phòng SGA304 tầng 3, rộng 38m², cửa sổ hướng Tây, khu vệ sinh khép kín. Thuộc tòa Sunrise Riverside Bình Thạnh, 215 Xô Viết Nghệ Tĩnh, Bình Thạnh, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGA"
+  },
+  {
+   "maPhong": "SGA305",
+   "tang": 3,
+   "dienTich": 37,
+   "giaThue": 5650000,
+   "tienCoc": 5650000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "nonglanh",
+    "giuong",
+    "tuquanao"
+   ],
+   "moTa": "Căn phòng SGA305 tầng 3, rộng 37m², cửa sổ hướng Nam, có ban công riêng, khu vệ sinh khép kín. Thuộc tòa Sunrise Riverside Bình Thạnh, 215 Xô Viết Nghệ Tĩnh, Bình Thạnh, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGA"
+  },
+  {
+   "maPhong": "SGA306",
+   "tang": 3,
+   "dienTich": 32,
+   "giaThue": 4600000,
+   "tienCoc": 4600000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "tulanh"
+   ],
+   "moTa": "Căn phòng SGA306 tầng 3, rộng 32m², cửa sổ hướng Tây Bắc, khu vệ sinh khép kín. Thuộc tòa Sunrise Riverside Bình Thạnh, 215 Xô Viết Nghệ Tĩnh, Bình Thạnh, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGA"
+  },
+  {
+   "maPhong": "SGA401",
+   "tang": 4,
+   "dienTich": 24,
+   "giaThue": 3550000,
+   "tienCoc": 7100000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "tuquanao",
+    "tulanh",
+    "banlamviec",
+    "ghe"
+   ],
+   "moTa": "Phòng SGA401 tầng 4, rộng 24m², cửa sổ hướng Nam, có ban công riêng, khu vệ sinh khép kín. Thuộc tòa Sunrise Riverside Bình Thạnh, 215 Xô Viết Nghệ Tĩnh, Bình Thạnh, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGA"
+  },
+  {
+   "maPhong": "SGA402",
+   "tang": 4,
+   "dienTich": 28,
+   "giaThue": 4650000,
+   "tienCoc": 4650000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "tuquanao",
+    "dieuhoa",
+    "tulanh",
+    "ghe",
+    "maygiat",
+    "bep",
+    "chen"
+   ],
+   "moTa": "Phòng trọ SGA402 tầng 4, rộng 28m², cửa sổ hướng Tây Nam, có ban công riêng, khu vệ sinh khép kín. Thuộc tòa Sunrise Riverside Bình Thạnh, 215 Xô Viết Nghệ Tĩnh, Bình Thạnh, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGA"
+  },
+  {
+   "maPhong": "SGA403",
+   "tang": 4,
+   "dienTich": 33,
+   "giaThue": 5200000,
+   "tienCoc": 5200000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao"
+   ],
+   "moTa": "Căn phòng SGA403 tầng 4, rộng 33m², cửa sổ hướng Đông, thoáng mát, nhiều ánh sáng tự nhiên, khu vệ sinh khép kín, yên tĩnh, ít ồn. Thuộc tòa Sunrise Riverside Bình Thạnh, 215 Xô Viết Nghệ Tĩnh, Bình Thạnh, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGA"
+  },
+  {
+   "maPhong": "SGA404",
+   "tang": 4,
+   "dienTich": 32,
+   "giaThue": 4950000,
+   "tienCoc": 9900000,
+   "soNguoiToiDa": 4,
+   "tienNghi": [
+    "wifi",
+    "giuong",
+    "tuquanao",
+    "maygiat"
+   ],
+   "moTa": "Phòng trọ SGA404 tầng 4, rộng 32m², cửa sổ hướng Nam, có ban công riêng, khu vệ sinh khép kín. Thuộc tòa Sunrise Riverside Bình Thạnh, 215 Xô Viết Nghệ Tĩnh, Bình Thạnh, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGA"
+  },
+  {
+   "maPhong": "SGA405",
+   "tang": 4,
+   "dienTich": 38,
+   "giaThue": 5800000,
+   "tienCoc": 5800000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "wifi",
+    "giuong",
+    "tuquanao",
+    "tulanh",
+    "bep",
+    "noi",
+    "bat"
+   ],
+   "moTa": "Phòng trọ SGA405 tầng 4, rộng 38m², cửa sổ hướng Đông, thoáng mát, nhiều ánh sáng tự nhiên, yên tĩnh, ít ồn. Thuộc tòa Sunrise Riverside Bình Thạnh, 215 Xô Viết Nghệ Tĩnh, Bình Thạnh, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGA"
+  },
+  {
+   "maPhong": "SGA406",
+   "tang": 4,
+   "dienTich": 24,
+   "giaThue": 4150000,
+   "tienCoc": 8300000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "giuong",
+    "tuquanao",
+    "bep"
+   ],
+   "moTa": "Phòng SGA406 tầng 4, rộng 24m², cửa sổ hướng Đông Nam, có ban công riêng, thoáng mát, nhiều ánh sáng tự nhiên, khu vệ sinh khép kín, yên tĩnh, ít ồn. Thuộc tòa Sunrise Riverside Bình Thạnh, 215 Xô Viết Nghệ Tĩnh, Bình Thạnh, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGA"
+  },
+  {
+   "maPhong": "SGB101",
+   "tang": 1,
+   "dienTich": 23,
+   "giaThue": 2650000,
+   "tienCoc": 5300000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong"
+   ],
+   "moTa": "Phòng SGB101 tầng 1, rộng 23m², cửa sổ hướng Tây, khu vệ sinh khép kín, gần cổng, tiện dắt xe. Thuộc tòa Green House Thủ Đức, 88 Võ Văn Ngân, Thủ Đức, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGB"
+  },
+  {
+   "maPhong": "SGB102",
+   "tang": 1,
+   "dienTich": 21,
+   "giaThue": 2850000,
+   "tienCoc": 5700000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "maygiat"
+   ],
+   "moTa": "Phòng SGB102 tầng 1, rộng 21m², cửa sổ hướng Tây Bắc, thoáng mát, nhiều ánh sáng tự nhiên, có gác lửng, gần cổng, tiện dắt xe. Thuộc tòa Green House Thủ Đức, 88 Võ Văn Ngân, Thủ Đức, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGB"
+  },
+  {
+   "maPhong": "SGB103",
+   "tang": 1,
+   "dienTich": 27,
+   "giaThue": 3350000,
+   "tienCoc": 3350000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "tuquanao",
+    "dieuhoa",
+    "ghe"
+   ],
+   "moTa": "Căn phòng SGB103 tầng 1, rộng 27m², cửa sổ hướng Tây, có ban công riêng, khu vệ sinh khép kín. Thuộc tòa Green House Thủ Đức, 88 Võ Văn Ngân, Thủ Đức, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGB"
+  },
+  {
+   "maPhong": "SGB104",
+   "tang": 1,
+   "dienTich": 20,
+   "giaThue": 3000000,
+   "tienCoc": 3000000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "banlamviec"
+   ],
+   "moTa": "Căn phòng SGB104 tầng 1, rộng 20m², cửa sổ hướng Nam, có ban công riêng, khu vệ sinh khép kín. Thuộc tòa Green House Thủ Đức, 88 Võ Văn Ngân, Thủ Đức, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGB"
+  },
+  {
+   "maPhong": "SGB105",
+   "tang": 1,
+   "dienTich": 32,
+   "giaThue": 4150000,
+   "tienCoc": 8300000,
+   "soNguoiToiDa": 4,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "tulanh",
+    "ghe",
+    "maygiat",
+    "bep",
+    "noi",
+    "bat"
+   ],
+   "moTa": "Phòng trọ SGB105 tầng 1, rộng 32m², cửa sổ hướng Đông Nam, có ban công riêng. Thuộc tòa Green House Thủ Đức, 88 Võ Văn Ngân, Thủ Đức, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGB"
+  },
+  {
+   "maPhong": "SGB106",
+   "tang": 1,
+   "dienTich": 26,
+   "giaThue": 3200000,
+   "tienCoc": 3200000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "banlamviec",
+    "maygiat"
+   ],
+   "moTa": "Phòng trọ SGB106 tầng 1, rộng 26m², cửa sổ hướng Đông Bắc, có ban công riêng, khu vệ sinh khép kín, gần cổng, tiện dắt xe. Thuộc tòa Green House Thủ Đức, 88 Võ Văn Ngân, Thủ Đức, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGB"
+  },
+  {
+   "maPhong": "SGB201",
+   "tang": 2,
+   "dienTich": 29,
+   "giaThue": 3600000,
+   "tienCoc": 3600000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tulanh",
+    "maygiat"
+   ],
+   "moTa": "Phòng trọ SGB201 tầng 2, rộng 29m², cửa sổ hướng Tây, khu vệ sinh khép kín. Thuộc tòa Green House Thủ Đức, 88 Võ Văn Ngân, Thủ Đức, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGB"
+  },
+  {
+   "maPhong": "SGB202",
+   "tang": 2,
+   "dienTich": 30,
+   "giaThue": 3800000,
+   "tienCoc": 3800000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "tulanh",
+    "banlamviec",
+    "maygiat"
+   ],
+   "moTa": "Căn phòng SGB202 tầng 2, rộng 30m², cửa sổ hướng Tây, khu vệ sinh khép kín. Thuộc tòa Green House Thủ Đức, 88 Võ Văn Ngân, Thủ Đức, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGB"
+  },
+  {
+   "maPhong": "SGB203",
+   "tang": 2,
+   "dienTich": 30,
+   "giaThue": 4050000,
+   "tienCoc": 4050000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "banlamviec",
+    "bep",
+    "noi",
+    "chen"
+   ],
+   "moTa": "Căn phòng SGB203 tầng 2, rộng 30m², cửa sổ hướng Nam, thoáng mát, nhiều ánh sáng tự nhiên, khu vệ sinh khép kín. Thuộc tòa Green House Thủ Đức, 88 Võ Văn Ngân, Thủ Đức, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGB"
+  },
+  {
+   "maPhong": "SGB204",
+   "tang": 2,
+   "dienTich": 24,
+   "giaThue": 2700000,
+   "tienCoc": 5400000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao"
+   ],
+   "moTa": "Phòng SGB204 tầng 2, rộng 24m², cửa sổ hướng Tây Nam, có ban công riêng, khu vệ sinh khép kín. Thuộc tòa Green House Thủ Đức, 88 Võ Văn Ngân, Thủ Đức, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGB"
+  },
+  {
+   "maPhong": "SGB205",
+   "tang": 2,
+   "dienTich": 34,
+   "giaThue": 4650000,
+   "tienCoc": 4650000,
+   "soNguoiToiDa": 4,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "bep",
+    "noi"
+   ],
+   "moTa": "Căn phòng SGB205 tầng 2, rộng 34m², cửa sổ hướng Tây, thoáng mát, nhiều ánh sáng tự nhiên. Thuộc tòa Green House Thủ Đức, 88 Võ Văn Ngân, Thủ Đức, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGB"
+  },
+  {
+   "maPhong": "SGB206",
+   "tang": 2,
+   "dienTich": 26,
+   "giaThue": 3300000,
+   "tienCoc": 3300000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "wifi",
+    "tuquanao",
+    "tulanh",
+    "bep",
+    "noi",
+    "bat"
+   ],
+   "moTa": "Phòng trọ SGB206 tầng 2, rộng 26m², cửa sổ hướng Đông Nam, khu vệ sinh khép kín. Thuộc tòa Green House Thủ Đức, 88 Võ Văn Ngân, Thủ Đức, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGB"
+  },
+  {
+   "maPhong": "SGB301",
+   "tang": 3,
+   "dienTich": 34,
+   "giaThue": 4600000,
+   "tienCoc": 9200000,
+   "soNguoiToiDa": 4,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "tulanh",
+    "ghe",
+    "bep",
+    "noi",
+    "chen"
+   ],
+   "moTa": "Phòng SGB301 tầng 3, rộng 34m², cửa sổ hướng Nam, có ban công riêng. Thuộc tòa Green House Thủ Đức, 88 Võ Văn Ngân, Thủ Đức, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGB"
+  },
+  {
+   "maPhong": "SGB302",
+   "tang": 3,
+   "dienTich": 25,
+   "giaThue": 3200000,
+   "tienCoc": 3200000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tulanh",
+    "banlamviec",
+    "tivi"
+   ],
+   "moTa": "Phòng SGB302 tầng 3, rộng 25m², cửa sổ hướng Tây, có ban công riêng, khu vệ sinh khép kín. Thuộc tòa Green House Thủ Đức, 88 Võ Văn Ngân, Thủ Đức, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGB"
+  },
+  {
+   "maPhong": "SGB303",
+   "tang": 3,
+   "dienTich": 23,
+   "giaThue": 3350000,
+   "tienCoc": 3350000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "nonglanh",
+    "tuquanao",
+    "dieuhoa"
+   ],
+   "moTa": "Căn phòng SGB303 tầng 3, rộng 23m², cửa sổ hướng Tây Nam, khu vệ sinh khép kín, yên tĩnh, ít ồn. Thuộc tòa Green House Thủ Đức, 88 Võ Văn Ngân, Thủ Đức, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGB"
+  },
+  {
+   "maPhong": "SGB304",
+   "tang": 3,
+   "dienTich": 30,
+   "giaThue": 3800000,
+   "tienCoc": 3800000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "tulanh"
+   ],
+   "moTa": "Phòng SGB304 tầng 3, rộng 30m², cửa sổ hướng Tây, thoáng mát, nhiều ánh sáng tự nhiên. Thuộc tòa Green House Thủ Đức, 88 Võ Văn Ngân, Thủ Đức, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGB"
+  },
+  {
+   "maPhong": "SGB305",
+   "tang": 3,
+   "dienTich": 32,
+   "giaThue": 4100000,
+   "tienCoc": 4100000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "banlamviec"
+   ],
+   "moTa": "Phòng trọ SGB305 tầng 3, rộng 32m², cửa sổ hướng Đông Bắc, khu vệ sinh khép kín. Thuộc tòa Green House Thủ Đức, 88 Võ Văn Ngân, Thủ Đức, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGB"
+  },
+  {
+   "maPhong": "SGB306",
+   "tang": 3,
+   "dienTich": 25,
+   "giaThue": 3750000,
+   "tienCoc": 7500000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "banlamviec",
+    "tivi",
+    "maygiat",
+    "bep",
+    "noi",
+    "chen",
+    "bat"
+   ],
+   "moTa": "Phòng trọ SGB306 tầng 3, rộng 25m², cửa sổ hướng Tây, có ban công riêng, khu vệ sinh khép kín, yên tĩnh, ít ồn. Thuộc tòa Green House Thủ Đức, 88 Võ Văn Ngân, Thủ Đức, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGB"
+  },
+  {
+   "maPhong": "SGB401",
+   "tang": 4,
+   "dienTich": 24,
+   "giaThue": 3350000,
+   "tienCoc": 3350000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao"
+   ],
+   "moTa": "Phòng SGB401 tầng 4, rộng 24m², cửa sổ hướng Tây, thoáng mát, nhiều ánh sáng tự nhiên. Thuộc tòa Green House Thủ Đức, 88 Võ Văn Ngân, Thủ Đức, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGB"
+  },
+  {
+   "maPhong": "SGB402",
+   "tang": 4,
+   "dienTich": 23,
+   "giaThue": 3700000,
+   "tienCoc": 3700000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "dieuhoa",
+    "banlamviec",
+    "tivi"
+   ],
+   "moTa": "Căn phòng SGB402 tầng 4, rộng 23m², cửa sổ hướng Tây Nam. Thuộc tòa Green House Thủ Đức, 88 Võ Văn Ngân, Thủ Đức, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGB"
+  },
+  {
+   "maPhong": "SGB403",
+   "tang": 4,
+   "dienTich": 34,
+   "giaThue": 4400000,
+   "tienCoc": 4400000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao"
+   ],
+   "moTa": "Căn phòng SGB403 tầng 4, rộng 34m², cửa sổ hướng Tây, khu vệ sinh khép kín. Thuộc tòa Green House Thủ Đức, 88 Võ Văn Ngân, Thủ Đức, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGB"
+  },
+  {
+   "maPhong": "SGB404",
+   "tang": 4,
+   "dienTich": 22,
+   "giaThue": 3150000,
+   "tienCoc": 6300000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "banlamviec",
+    "ghe"
+   ],
+   "moTa": "Phòng SGB404 tầng 4, rộng 22m², cửa sổ hướng Nam, có ban công riêng, có gác lửng, khu vệ sinh khép kín. Thuộc tòa Green House Thủ Đức, 88 Võ Văn Ngân, Thủ Đức, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGB"
+  },
+  {
+   "maPhong": "SGB405",
+   "tang": 4,
+   "dienTich": 23,
+   "giaThue": 3700000,
+   "tienCoc": 3700000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "dieuhoa",
+    "tulanh"
+   ],
+   "moTa": "Phòng SGB405 tầng 4, rộng 23m², cửa sổ hướng Tây Nam, thoáng mát, nhiều ánh sáng tự nhiên, khu vệ sinh khép kín. Thuộc tòa Green House Thủ Đức, 88 Võ Văn Ngân, Thủ Đức, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGB"
+  },
+  {
+   "maPhong": "SGB406",
+   "tang": 4,
+   "dienTich": 34,
+   "giaThue": 4950000,
+   "tienCoc": 4950000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "nonglanh",
+    "tuquanao",
+    "tivi"
+   ],
+   "moTa": "Phòng SGB406 tầng 4, rộng 34m², cửa sổ hướng Bắc, thoáng mát, nhiều ánh sáng tự nhiên, khu vệ sinh khép kín, yên tĩnh, ít ồn. Thuộc tòa Green House Thủ Đức, 88 Võ Văn Ngân, Thủ Đức, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGB"
+  },
+  {
+   "maPhong": "SGC101",
+   "tang": 1,
+   "dienTich": 26,
+   "giaThue": 4350000,
+   "tienCoc": 4350000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "wifi",
+    "giuong",
+    "tulanh",
+    "bep",
+    "noi",
+    "chen",
+    "bat"
+   ],
+   "moTa": "Căn phòng SGC101 tầng 1, rộng 26m², cửa sổ hướng Đông, khu vệ sinh khép kín. Thuộc tòa Garden Residence Quận 7, 402 Nguyễn Văn Linh, Quận 7, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGC"
+  },
+  {
+   "maPhong": "SGC102",
+   "tang": 1,
+   "dienTich": 40,
+   "giaThue": 6750000,
+   "tienCoc": 13500000,
+   "soNguoiToiDa": 4,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "tivi",
+    "bep",
+    "noi",
+    "chen",
+    "bat"
+   ],
+   "moTa": "Phòng SGC102 tầng 1, rộng 40m², cửa sổ hướng Tây Bắc, thoáng mát, nhiều ánh sáng tự nhiên, khu vệ sinh khép kín. Thuộc tòa Garden Residence Quận 7, 402 Nguyễn Văn Linh, Quận 7, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGC"
+  },
+  {
+   "maPhong": "SGC103",
+   "tang": 1,
+   "dienTich": 30,
+   "giaThue": 5200000,
+   "tienCoc": 5200000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "tulanh",
+    "maygiat",
+    "bep",
+    "noi",
+    "chen",
+    "bat"
+   ],
+   "moTa": "Phòng trọ SGC103 tầng 1, rộng 30m², cửa sổ hướng Đông Nam, gần cổng, tiện dắt xe. Thuộc tòa Garden Residence Quận 7, 402 Nguyễn Văn Linh, Quận 7, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGC"
+  },
+  {
+   "maPhong": "SGC104",
+   "tang": 1,
+   "dienTich": 35,
+   "giaThue": 6500000,
+   "tienCoc": 6500000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "banlamviec",
+    "maygiat",
+    "bep",
+    "noi",
+    "chen"
+   ],
+   "moTa": "Phòng SGC104 tầng 1, rộng 35m², cửa sổ hướng Nam, thoáng mát, nhiều ánh sáng tự nhiên, gần cổng, tiện dắt xe. Thuộc tòa Garden Residence Quận 7, 402 Nguyễn Văn Linh, Quận 7, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGC"
+  },
+  {
+   "maPhong": "SGC105",
+   "tang": 1,
+   "dienTich": 34,
+   "giaThue": 5800000,
+   "tienCoc": 5800000,
+   "soNguoiToiDa": 4,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "banlamviec",
+    "ghe",
+    "tivi",
+    "maygiat",
+    "bep",
+    "noi",
+    "bat"
+   ],
+   "moTa": "Phòng SGC105 tầng 1, rộng 34m², cửa sổ hướng Tây Bắc. Thuộc tòa Garden Residence Quận 7, 402 Nguyễn Văn Linh, Quận 7, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGC"
+  },
+  {
+   "maPhong": "SGC106",
+   "tang": 1,
+   "dienTich": 40,
+   "giaThue": 7450000,
+   "tienCoc": 7450000,
+   "soNguoiToiDa": 4,
+   "tienNghi": [
+    "wifi",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "tulanh",
+    "banlamviec",
+    "tivi",
+    "maygiat"
+   ],
+   "moTa": "Căn phòng SGC106 tầng 1, rộng 40m², cửa sổ hướng Nam, thoáng mát, nhiều ánh sáng tự nhiên, gần cổng, tiện dắt xe. Thuộc tòa Garden Residence Quận 7, 402 Nguyễn Văn Linh, Quận 7, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGC"
+  },
+  {
+   "maPhong": "SGC201",
+   "tang": 2,
+   "dienTich": 38,
+   "giaThue": 6300000,
+   "tienCoc": 12600000,
+   "soNguoiToiDa": 4,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "tuquanao",
+    "dieuhoa",
+    "tulanh",
+    "banlamviec",
+    "ghe",
+    "tivi",
+    "bep",
+    "noi",
+    "chen",
+    "bat"
+   ],
+   "moTa": "Căn phòng SGC201 tầng 2, rộng 38m², cửa sổ hướng Đông Nam, có ban công riêng, khu vệ sinh khép kín. Thuộc tòa Garden Residence Quận 7, 402 Nguyễn Văn Linh, Quận 7, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGC"
+  },
+  {
+   "maPhong": "SGC202",
+   "tang": 2,
+   "dienTich": 40,
+   "giaThue": 6950000,
+   "tienCoc": 6950000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "tulanh"
+   ],
+   "moTa": "Phòng SGC202 tầng 2, rộng 40m², cửa sổ hướng Bắc. Thuộc tòa Garden Residence Quận 7, 402 Nguyễn Văn Linh, Quận 7, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGC"
+  },
+  {
+   "maPhong": "SGC203",
+   "tang": 2,
+   "dienTich": 38,
+   "giaThue": 6250000,
+   "tienCoc": 12500000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "tulanh",
+    "banlamviec",
+    "ghe"
+   ],
+   "moTa": "Căn phòng SGC203 tầng 2, rộng 38m², cửa sổ hướng Tây Bắc, khu vệ sinh khép kín. Thuộc tòa Garden Residence Quận 7, 402 Nguyễn Văn Linh, Quận 7, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGC"
+  },
+  {
+   "maPhong": "SGC204",
+   "tang": 2,
+   "dienTich": 32,
+   "giaThue": 5500000,
+   "tienCoc": 11000000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "banlamviec",
+    "ghe",
+    "maygiat",
+    "bep",
+    "chen",
+    "bat"
+   ],
+   "moTa": "Phòng SGC204 tầng 2, rộng 32m², cửa sổ hướng Nam, khu vệ sinh khép kín. Thuộc tòa Garden Residence Quận 7, 402 Nguyễn Văn Linh, Quận 7, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGC"
+  },
+  {
+   "maPhong": "SGC205",
+   "tang": 2,
+   "dienTich": 32,
+   "giaThue": 5500000,
+   "tienCoc": 11000000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "bep",
+    "noi",
+    "bat"
+   ],
+   "moTa": "Phòng SGC205 tầng 2, rộng 32m², cửa sổ hướng Tây. Thuộc tòa Garden Residence Quận 7, 402 Nguyễn Văn Linh, Quận 7, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGC"
+  },
+  {
+   "maPhong": "SGC206",
+   "tang": 2,
+   "dienTich": 39,
+   "giaThue": 7050000,
+   "tienCoc": 7050000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "banlamviec",
+    "tivi"
+   ],
+   "moTa": "Phòng trọ SGC206 tầng 2, rộng 39m², cửa sổ hướng Đông Nam. Thuộc tòa Garden Residence Quận 7, 402 Nguyễn Văn Linh, Quận 7, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGC"
+  },
+  {
+   "maPhong": "SGC301",
+   "tang": 3,
+   "dienTich": 34,
+   "giaThue": 5500000,
+   "tienCoc": 5500000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "tulanh",
+    "ghe",
+    "tivi"
+   ],
+   "moTa": "Phòng trọ SGC301 tầng 3, rộng 34m², cửa sổ hướng Tây Nam, có ban công riêng, khu vệ sinh khép kín. Thuộc tòa Garden Residence Quận 7, 402 Nguyễn Văn Linh, Quận 7, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGC"
+  },
+  {
+   "maPhong": "SGC302",
+   "tang": 3,
+   "dienTich": 43,
+   "giaThue": 7650000,
+   "tienCoc": 7650000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa"
+   ],
+   "moTa": "Căn phòng SGC302 tầng 3, rộng 43m², cửa sổ hướng Tây Nam, có ban công riêng, khu vệ sinh khép kín. Thuộc tòa Garden Residence Quận 7, 402 Nguyễn Văn Linh, Quận 7, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGC"
+  },
+  {
+   "maPhong": "SGC303",
+   "tang": 3,
+   "dienTich": 27,
+   "giaThue": 5100000,
+   "tienCoc": 5100000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "tulanh",
+    "banlamviec",
+    "bep",
+    "noi",
+    "chen",
+    "bat"
+   ],
+   "moTa": "Phòng trọ SGC303 tầng 3, rộng 27m², cửa sổ hướng Đông Bắc, yên tĩnh, ít ồn. Thuộc tòa Garden Residence Quận 7, 402 Nguyễn Văn Linh, Quận 7, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGC"
+  },
+  {
+   "maPhong": "SGC304",
+   "tang": 3,
+   "dienTich": 44,
+   "giaThue": 7950000,
+   "tienCoc": 7950000,
+   "soNguoiToiDa": 4,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "tivi"
+   ],
+   "moTa": "Phòng SGC304 tầng 3, rộng 44m², cửa sổ hướng Đông Nam, yên tĩnh, ít ồn. Thuộc tòa Garden Residence Quận 7, 402 Nguyễn Văn Linh, Quận 7, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGC"
+  },
+  {
+   "maPhong": "SGC305",
+   "tang": 3,
+   "dienTich": 39,
+   "giaThue": 7450000,
+   "tienCoc": 7450000,
+   "soNguoiToiDa": 4,
+   "tienNghi": [
+    "wifi",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "tulanh",
+    "bep",
+    "noi",
+    "chen"
+   ],
+   "moTa": "Phòng SGC305 tầng 3, rộng 39m², cửa sổ hướng Đông Nam, có ban công riêng, khu vệ sinh khép kín, yên tĩnh, ít ồn. Thuộc tòa Garden Residence Quận 7, 402 Nguyễn Văn Linh, Quận 7, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGC"
+  },
+  {
+   "maPhong": "SGC306",
+   "tang": 3,
+   "dienTich": 43,
+   "giaThue": 7900000,
+   "tienCoc": 7900000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "tulanh"
+   ],
+   "moTa": "Phòng trọ SGC306 tầng 3, rộng 43m², cửa sổ hướng Đông Nam. Thuộc tòa Garden Residence Quận 7, 402 Nguyễn Văn Linh, Quận 7, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGC"
+  },
+  {
+   "maPhong": "SGD101",
+   "tang": 1,
+   "dienTich": 22,
+   "giaThue": 3000000,
+   "tienCoc": 6000000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "tuquanao",
+    "tulanh"
+   ],
+   "moTa": "Phòng trọ SGD101 tầng 1, rộng 22m², cửa sổ hướng Tây, có ban công riêng, khu vệ sinh khép kín. Thuộc tòa Home Plus Tân Bình, 156 Cộng Hòa, Tân Bình, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGD"
+  },
+  {
+   "maPhong": "SGD102",
+   "tang": 1,
+   "dienTich": 30,
+   "giaThue": 4350000,
+   "tienCoc": 4350000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "tulanh"
+   ],
+   "moTa": "Phòng SGD102 tầng 1, rộng 30m², cửa sổ hướng Đông Nam, khu vệ sinh khép kín, gần cổng, tiện dắt xe. Thuộc tòa Home Plus Tân Bình, 156 Cộng Hòa, Tân Bình, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGD"
+  },
+  {
+   "maPhong": "SGD103",
+   "tang": 1,
+   "dienTich": 30,
+   "giaThue": 4000000,
+   "tienCoc": 4000000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "dieuhoa"
+   ],
+   "moTa": "Phòng trọ SGD103 tầng 1, rộng 30m², cửa sổ hướng Tây Nam, có ban công riêng, gần cổng, tiện dắt xe. Thuộc tòa Home Plus Tân Bình, 156 Cộng Hòa, Tân Bình, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGD"
+  },
+  {
+   "maPhong": "SGD104",
+   "tang": 1,
+   "dienTich": 19,
+   "giaThue": 2700000,
+   "tienCoc": 5400000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "giuong",
+    "tuquanao",
+    "banlamviec"
+   ],
+   "moTa": "Phòng trọ SGD104 tầng 1, rộng 19m², cửa sổ hướng Đông Nam, có gác lửng, gần cổng, tiện dắt xe. Thuộc tòa Home Plus Tân Bình, 156 Cộng Hòa, Tân Bình, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGD"
+  },
+  {
+   "maPhong": "SGD105",
+   "tang": 1,
+   "dienTich": 17,
+   "giaThue": 2750000,
+   "tienCoc": 5500000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "banlamviec",
+    "ghe",
+    "maygiat"
+   ],
+   "moTa": "Phòng SGD105 tầng 1, rộng 17m², cửa sổ hướng Nam, có gác lửng, gần cổng, tiện dắt xe. Thuộc tòa Home Plus Tân Bình, 156 Cộng Hòa, Tân Bình, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGD"
+  },
+  {
+   "maPhong": "SGD106",
+   "tang": 1,
+   "dienTich": 23,
+   "giaThue": 2800000,
+   "tienCoc": 2800000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao"
+   ],
+   "moTa": "Phòng trọ SGD106 tầng 1, rộng 23m², cửa sổ hướng Tây Bắc, có ban công riêng, thoáng mát, nhiều ánh sáng tự nhiên, khu vệ sinh khép kín. Thuộc tòa Home Plus Tân Bình, 156 Cộng Hòa, Tân Bình, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGD"
+  },
+  {
+   "maPhong": "SGD201",
+   "tang": 2,
+   "dienTich": 21,
+   "giaThue": 3300000,
+   "tienCoc": 3300000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "tulanh",
+    "banlamviec"
+   ],
+   "moTa": "Phòng trọ SGD201 tầng 2, rộng 21m², cửa sổ hướng Đông, khu vệ sinh khép kín. Thuộc tòa Home Plus Tân Bình, 156 Cộng Hòa, Tân Bình, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGD"
+  },
+  {
+   "maPhong": "SGD202",
+   "tang": 2,
+   "dienTich": 24,
+   "giaThue": 3700000,
+   "tienCoc": 3700000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "banlamviec"
+   ],
+   "moTa": "Phòng SGD202 tầng 2, rộng 24m², cửa sổ hướng Đông Bắc, có ban công riêng, thoáng mát, nhiều ánh sáng tự nhiên. Thuộc tòa Home Plus Tân Bình, 156 Cộng Hòa, Tân Bình, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGD"
+  },
+  {
+   "maPhong": "SGD203",
+   "tang": 2,
+   "dienTich": 30,
+   "giaThue": 3950000,
+   "tienCoc": 7900000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "tivi"
+   ],
+   "moTa": "Phòng trọ SGD203 tầng 2, rộng 30m², cửa sổ hướng Tây Nam, khu vệ sinh khép kín. Thuộc tòa Home Plus Tân Bình, 156 Cộng Hòa, Tân Bình, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGD"
+  },
+  {
+   "maPhong": "SGD204",
+   "tang": 2,
+   "dienTich": 29,
+   "giaThue": 3550000,
+   "tienCoc": 7100000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "bep",
+    "noi"
+   ],
+   "moTa": "Căn phòng SGD204 tầng 2, rộng 29m², cửa sổ hướng Tây Nam, có ban công riêng, thoáng mát, nhiều ánh sáng tự nhiên. Thuộc tòa Home Plus Tân Bình, 156 Cộng Hòa, Tân Bình, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGD"
+  },
+  {
+   "maPhong": "SGD205",
+   "tang": 2,
+   "dienTich": 25,
+   "giaThue": 3300000,
+   "tienCoc": 3300000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "tulanh",
+    "banlamviec",
+    "tivi"
+   ],
+   "moTa": "Phòng SGD205 tầng 2, rộng 25m², cửa sổ hướng Đông Bắc, khu vệ sinh khép kín. Thuộc tòa Home Plus Tân Bình, 156 Cộng Hòa, Tân Bình, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGD"
+  },
+  {
+   "maPhong": "SGD206",
+   "tang": 2,
+   "dienTich": 20,
+   "giaThue": 2400000,
+   "tienCoc": 2400000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong"
+   ],
+   "moTa": "Phòng trọ SGD206 tầng 2, rộng 20m², cửa sổ hướng Đông Nam, khu vệ sinh khép kín. Thuộc tòa Home Plus Tân Bình, 156 Cộng Hòa, Tân Bình, Thành phố Hồ Chí Minh.",
+   "toaNha": "SGD"
+  },
+  {
+   "maPhong": "HNA101",
+   "tang": 1,
+   "dienTich": 32,
+   "giaThue": 4500000,
+   "tienCoc": 9000000,
+   "soNguoiToiDa": 4,
+   "tienNghi": [
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "tulanh"
+   ],
+   "moTa": "Căn phòng HNA101 tầng 1, rộng 32m², cửa sổ hướng Tây Nam, khu vệ sinh khép kín, gần cổng, tiện dắt xe. Thuộc tòa Skyline Cầu Giấy, 72 Trần Duy Hưng, Cầu Giấy, Thành phố Hà Nội.",
+   "toaNha": "HNA"
+  },
+  {
+   "maPhong": "HNA102",
+   "tang": 1,
+   "dienTich": 23,
+   "giaThue": 3300000,
+   "tienCoc": 3300000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong"
+   ],
+   "moTa": "Phòng trọ HNA102 tầng 1, rộng 23m², cửa sổ hướng Bắc, gần cổng, tiện dắt xe. Thuộc tòa Skyline Cầu Giấy, 72 Trần Duy Hưng, Cầu Giấy, Thành phố Hà Nội.",
+   "toaNha": "HNA"
+  },
+  {
+   "maPhong": "HNA103",
+   "tang": 1,
+   "dienTich": 36,
+   "giaThue": 5100000,
+   "tienCoc": 5100000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "tuquanao",
+    "ghe",
+    "maygiat"
+   ],
+   "moTa": "Căn phòng HNA103 tầng 1, rộng 36m², cửa sổ hướng Tây Bắc, khu vệ sinh khép kín. Thuộc tòa Skyline Cầu Giấy, 72 Trần Duy Hưng, Cầu Giấy, Thành phố Hà Nội.",
+   "toaNha": "HNA"
+  },
+  {
+   "maPhong": "HNA104",
+   "tang": 1,
+   "dienTich": 32,
+   "giaThue": 4750000,
+   "tienCoc": 4750000,
+   "soNguoiToiDa": 4,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "tulanh",
+    "maygiat"
+   ],
+   "moTa": "Phòng trọ HNA104 tầng 1, rộng 32m², cửa sổ hướng Tây Bắc, gần cổng, tiện dắt xe. Thuộc tòa Skyline Cầu Giấy, 72 Trần Duy Hưng, Cầu Giấy, Thành phố Hà Nội.",
+   "toaNha": "HNA"
+  },
+  {
+   "maPhong": "HNA105",
+   "tang": 1,
+   "dienTich": 23,
+   "giaThue": 3650000,
+   "tienCoc": 3650000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "tulanh",
+    "maygiat"
+   ],
+   "moTa": "Phòng trọ HNA105 tầng 1, rộng 23m², cửa sổ hướng Tây Nam, có ban công riêng, khu vệ sinh khép kín. Thuộc tòa Skyline Cầu Giấy, 72 Trần Duy Hưng, Cầu Giấy, Thành phố Hà Nội.",
+   "toaNha": "HNA"
+  },
+  {
+   "maPhong": "HNA106",
+   "tang": 1,
+   "dienTich": 27,
+   "giaThue": 4550000,
+   "tienCoc": 9100000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "bep",
+    "chen",
+    "bat"
+   ],
+   "moTa": "Phòng trọ HNA106 tầng 1, rộng 27m², cửa sổ hướng Bắc, khu vệ sinh khép kín, gần cổng, tiện dắt xe. Thuộc tòa Skyline Cầu Giấy, 72 Trần Duy Hưng, Cầu Giấy, Thành phố Hà Nội.",
+   "toaNha": "HNA"
+  },
+  {
+   "maPhong": "HNA201",
+   "tang": 2,
+   "dienTich": 36,
+   "giaThue": 5350000,
+   "tienCoc": 5350000,
+   "soNguoiToiDa": 4,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "ghe"
+   ],
+   "moTa": "Phòng HNA201 tầng 2, rộng 36m², cửa sổ hướng Đông Nam, thoáng mát, nhiều ánh sáng tự nhiên. Thuộc tòa Skyline Cầu Giấy, 72 Trần Duy Hưng, Cầu Giấy, Thành phố Hà Nội.",
+   "toaNha": "HNA"
+  },
+  {
+   "maPhong": "HNA202",
+   "tang": 2,
+   "dienTich": 34,
+   "giaThue": 5450000,
+   "tienCoc": 10900000,
+   "soNguoiToiDa": 4,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "tulanh"
+   ],
+   "moTa": "Phòng trọ HNA202 tầng 2, rộng 34m², cửa sổ hướng Đông, có ban công riêng. Thuộc tòa Skyline Cầu Giấy, 72 Trần Duy Hưng, Cầu Giấy, Thành phố Hà Nội.",
+   "toaNha": "HNA"
+  },
+  {
+   "maPhong": "HNA203",
+   "tang": 2,
+   "dienTich": 32,
+   "giaThue": 5050000,
+   "tienCoc": 5050000,
+   "soNguoiToiDa": 4,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tivi"
+   ],
+   "moTa": "Căn phòng HNA203 tầng 2, rộng 32m², cửa sổ hướng Đông Nam, khu vệ sinh khép kín. Thuộc tòa Skyline Cầu Giấy, 72 Trần Duy Hưng, Cầu Giấy, Thành phố Hà Nội.",
+   "toaNha": "HNA"
+  },
+  {
+   "maPhong": "HNA204",
+   "tang": 2,
+   "dienTich": 29,
+   "giaThue": 5100000,
+   "tienCoc": 5100000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "tivi",
+    "maygiat"
+   ],
+   "moTa": "Phòng HNA204 tầng 2, rộng 29m², cửa sổ hướng Đông, thoáng mát, nhiều ánh sáng tự nhiên, khu vệ sinh khép kín. Thuộc tòa Skyline Cầu Giấy, 72 Trần Duy Hưng, Cầu Giấy, Thành phố Hà Nội.",
+   "toaNha": "HNA"
+  },
+  {
+   "maPhong": "HNA205",
+   "tang": 2,
+   "dienTich": 20,
+   "giaThue": 3400000,
+   "tienCoc": 3400000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "tulanh",
+    "banlamviec",
+    "tivi"
+   ],
+   "moTa": "Phòng HNA205 tầng 2, rộng 20m², cửa sổ hướng Đông, có ban công riêng, thoáng mát, nhiều ánh sáng tự nhiên, có gác lửng. Thuộc tòa Skyline Cầu Giấy, 72 Trần Duy Hưng, Cầu Giấy, Thành phố Hà Nội.",
+   "toaNha": "HNA"
+  },
+  {
+   "maPhong": "HNA206",
+   "tang": 2,
+   "dienTich": 22,
+   "giaThue": 3450000,
+   "tienCoc": 3450000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "tuquanao",
+    "ghe",
+    "tivi"
+   ],
+   "moTa": "Căn phòng HNA206 tầng 2, rộng 22m², cửa sổ hướng Đông Nam, có ban công riêng, thoáng mát, nhiều ánh sáng tự nhiên. Thuộc tòa Skyline Cầu Giấy, 72 Trần Duy Hưng, Cầu Giấy, Thành phố Hà Nội.",
+   "toaNha": "HNA"
+  },
+  {
+   "maPhong": "HNA301",
+   "tang": 3,
+   "dienTich": 27,
+   "giaThue": 3850000,
+   "tienCoc": 7700000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "banlamviec",
+    "tivi"
+   ],
+   "moTa": "Căn phòng HNA301 tầng 3, rộng 27m², cửa sổ hướng Tây Nam, yên tĩnh, ít ồn. Thuộc tòa Skyline Cầu Giấy, 72 Trần Duy Hưng, Cầu Giấy, Thành phố Hà Nội.",
+   "toaNha": "HNA"
+  },
+  {
+   "maPhong": "HNA302",
+   "tang": 3,
+   "dienTich": 23,
+   "giaThue": 3650000,
+   "tienCoc": 3650000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "tivi"
+   ],
+   "moTa": "Phòng HNA302 tầng 3, rộng 23m², cửa sổ hướng Đông Bắc, khu vệ sinh khép kín, yên tĩnh, ít ồn. Thuộc tòa Skyline Cầu Giấy, 72 Trần Duy Hưng, Cầu Giấy, Thành phố Hà Nội.",
+   "toaNha": "HNA"
+  },
+  {
+   "maPhong": "HNA303",
+   "tang": 3,
+   "dienTich": 29,
+   "giaThue": 4600000,
+   "tienCoc": 4600000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "dieuhoa",
+    "ghe",
+    "tivi",
+    "bep",
+    "chen",
+    "bat"
+   ],
+   "moTa": "Phòng HNA303 tầng 3, rộng 29m², cửa sổ hướng Nam, khu vệ sinh khép kín. Thuộc tòa Skyline Cầu Giấy, 72 Trần Duy Hưng, Cầu Giấy, Thành phố Hà Nội.",
+   "toaNha": "HNA"
+  },
+  {
+   "maPhong": "HNA304",
+   "tang": 3,
+   "dienTich": 34,
+   "giaThue": 5950000,
+   "tienCoc": 5950000,
+   "soNguoiToiDa": 4,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "dieuhoa",
+    "tulanh",
+    "banlamviec",
+    "ghe",
+    "maygiat"
+   ],
+   "moTa": "Phòng trọ HNA304 tầng 3, rộng 34m², cửa sổ hướng Nam, có ban công riêng, khu vệ sinh khép kín, yên tĩnh, ít ồn. Thuộc tòa Skyline Cầu Giấy, 72 Trần Duy Hưng, Cầu Giấy, Thành phố Hà Nội.",
+   "toaNha": "HNA"
+  },
+  {
+   "maPhong": "HNA305",
+   "tang": 3,
+   "dienTich": 25,
+   "giaThue": 3750000,
+   "tienCoc": 3750000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "tulanh",
+    "banlamviec",
+    "bep",
+    "bat"
+   ],
+   "moTa": "Phòng HNA305 tầng 3, rộng 25m², cửa sổ hướng Nam, có ban công riêng, thoáng mát, nhiều ánh sáng tự nhiên. Thuộc tòa Skyline Cầu Giấy, 72 Trần Duy Hưng, Cầu Giấy, Thành phố Hà Nội.",
+   "toaNha": "HNA"
+  },
+  {
+   "maPhong": "HNA306",
+   "tang": 3,
+   "dienTich": 32,
+   "giaThue": 4950000,
+   "tienCoc": 4950000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "maygiat"
+   ],
+   "moTa": "Căn phòng HNA306 tầng 3, rộng 32m², cửa sổ hướng Đông Nam, có ban công riêng, thoáng mát, nhiều ánh sáng tự nhiên, yên tĩnh, ít ồn. Thuộc tòa Skyline Cầu Giấy, 72 Trần Duy Hưng, Cầu Giấy, Thành phố Hà Nội.",
+   "toaNha": "HNA"
+  },
+  {
+   "maPhong": "HNB101",
+   "tang": 1,
+   "dienTich": 22,
+   "giaThue": 2750000,
+   "tienCoc": 2750000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa"
+   ],
+   "moTa": "Phòng trọ HNB101 tầng 1, rộng 22m², cửa sổ hướng Tây Bắc, có ban công riêng, gần cổng, tiện dắt xe. Thuộc tòa Hanoi Central Thanh Xuân, 19 Nguyễn Trãi, Thanh Xuân, Thành phố Hà Nội.",
+   "toaNha": "HNB"
+  },
+  {
+   "maPhong": "HNB102",
+   "tang": 1,
+   "dienTich": 25,
+   "giaThue": 3550000,
+   "tienCoc": 3550000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "tulanh",
+    "maygiat"
+   ],
+   "moTa": "Phòng HNB102 tầng 1, rộng 25m², cửa sổ hướng Nam. Thuộc tòa Hanoi Central Thanh Xuân, 19 Nguyễn Trãi, Thanh Xuân, Thành phố Hà Nội.",
+   "toaNha": "HNB"
+  },
+  {
+   "maPhong": "HNB103",
+   "tang": 1,
+   "dienTich": 20,
+   "giaThue": 2600000,
+   "tienCoc": 2600000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "tuquanao",
+    "dieuhoa",
+    "ghe"
+   ],
+   "moTa": "Phòng trọ HNB103 tầng 1, rộng 20m², cửa sổ hướng Bắc, có ban công riêng, thoáng mát, nhiều ánh sáng tự nhiên, khu vệ sinh khép kín. Thuộc tòa Hanoi Central Thanh Xuân, 19 Nguyễn Trãi, Thanh Xuân, Thành phố Hà Nội.",
+   "toaNha": "HNB"
+  },
+  {
+   "maPhong": "HNB104",
+   "tang": 1,
+   "dienTich": 25,
+   "giaThue": 3350000,
+   "tienCoc": 3350000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "ghe"
+   ],
+   "moTa": "Phòng trọ HNB104 tầng 1, rộng 25m², cửa sổ hướng Bắc, có ban công riêng, thoáng mát, nhiều ánh sáng tự nhiên, gần cổng, tiện dắt xe. Thuộc tòa Hanoi Central Thanh Xuân, 19 Nguyễn Trãi, Thanh Xuân, Thành phố Hà Nội.",
+   "toaNha": "HNB"
+  },
+  {
+   "maPhong": "HNB105",
+   "tang": 1,
+   "dienTich": 28,
+   "giaThue": 3750000,
+   "tienCoc": 3750000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "banlamviec",
+    "bep",
+    "noi",
+    "chen",
+    "bat"
+   ],
+   "moTa": "Phòng trọ HNB105 tầng 1, rộng 28m², cửa sổ hướng Bắc, có ban công riêng. Thuộc tòa Hanoi Central Thanh Xuân, 19 Nguyễn Trãi, Thanh Xuân, Thành phố Hà Nội.",
+   "toaNha": "HNB"
+  },
+  {
+   "maPhong": "HNB106",
+   "tang": 1,
+   "dienTich": 20,
+   "giaThue": 2650000,
+   "tienCoc": 2650000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao"
+   ],
+   "moTa": "Phòng trọ HNB106 tầng 1, rộng 20m², cửa sổ hướng Đông Bắc, khu vệ sinh khép kín. Thuộc tòa Hanoi Central Thanh Xuân, 19 Nguyễn Trãi, Thanh Xuân, Thành phố Hà Nội.",
+   "toaNha": "HNB"
+  },
+  {
+   "maPhong": "HNB201",
+   "tang": 2,
+   "dienTich": 20,
+   "giaThue": 2800000,
+   "tienCoc": 2800000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "banlamviec"
+   ],
+   "moTa": "Phòng trọ HNB201 tầng 2, rộng 20m², cửa sổ hướng Tây, có gác lửng. Thuộc tòa Hanoi Central Thanh Xuân, 19 Nguyễn Trãi, Thanh Xuân, Thành phố Hà Nội.",
+   "toaNha": "HNB"
+  },
+  {
+   "maPhong": "HNB202",
+   "tang": 2,
+   "dienTich": 29,
+   "giaThue": 4100000,
+   "tienCoc": 4100000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "tulanh",
+    "bep",
+    "chen",
+    "bat"
+   ],
+   "moTa": "Phòng HNB202 tầng 2, rộng 29m², cửa sổ hướng Tây, khu vệ sinh khép kín. Thuộc tòa Hanoi Central Thanh Xuân, 19 Nguyễn Trãi, Thanh Xuân, Thành phố Hà Nội.",
+   "toaNha": "HNB"
+  },
+  {
+   "maPhong": "HNB203",
+   "tang": 2,
+   "dienTich": 21,
+   "giaThue": 3000000,
+   "tienCoc": 3000000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "tulanh"
+   ],
+   "moTa": "Phòng trọ HNB203 tầng 2, rộng 21m², cửa sổ hướng Nam, khu vệ sinh khép kín. Thuộc tòa Hanoi Central Thanh Xuân, 19 Nguyễn Trãi, Thanh Xuân, Thành phố Hà Nội.",
+   "toaNha": "HNB"
+  },
+  {
+   "maPhong": "HNB204",
+   "tang": 2,
+   "dienTich": 26,
+   "giaThue": 3500000,
+   "tienCoc": 3500000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "tuquanao",
+    "tulanh",
+    "maygiat"
+   ],
+   "moTa": "Phòng trọ HNB204 tầng 2, rộng 26m², cửa sổ hướng Tây Nam, có ban công riêng. Thuộc tòa Hanoi Central Thanh Xuân, 19 Nguyễn Trãi, Thanh Xuân, Thành phố Hà Nội.",
+   "toaNha": "HNB"
+  },
+  {
+   "maPhong": "HNB205",
+   "tang": 2,
+   "dienTich": 22,
+   "giaThue": 3250000,
+   "tienCoc": 3250000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "tuquanao",
+    "dieuhoa",
+    "tulanh",
+    "maygiat"
+   ],
+   "moTa": "Căn phòng HNB205 tầng 2, rộng 22m², cửa sổ hướng Bắc, khu vệ sinh khép kín. Thuộc tòa Hanoi Central Thanh Xuân, 19 Nguyễn Trãi, Thanh Xuân, Thành phố Hà Nội.",
+   "toaNha": "HNB"
+  },
+  {
+   "maPhong": "HNB206",
+   "tang": 2,
+   "dienTich": 24,
+   "giaThue": 3500000,
+   "tienCoc": 3500000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "tulanh",
+    "banlamviec",
+    "bep",
+    "noi"
+   ],
+   "moTa": "Căn phòng HNB206 tầng 2, rộng 24m², cửa sổ hướng Nam, thoáng mát, nhiều ánh sáng tự nhiên. Thuộc tòa Hanoi Central Thanh Xuân, 19 Nguyễn Trãi, Thanh Xuân, Thành phố Hà Nội.",
+   "toaNha": "HNB"
+  },
+  {
+   "maPhong": "HNB301",
+   "tang": 3,
+   "dienTich": 22,
+   "giaThue": 3100000,
+   "tienCoc": 3100000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "giuong",
+    "tuquanao"
+   ],
+   "moTa": "Căn phòng HNB301 tầng 3, rộng 22m², cửa sổ hướng Bắc, khu vệ sinh khép kín, yên tĩnh, ít ồn. Thuộc tòa Hanoi Central Thanh Xuân, 19 Nguyễn Trãi, Thanh Xuân, Thành phố Hà Nội.",
+   "toaNha": "HNB"
+  },
+  {
+   "maPhong": "HNB302",
+   "tang": 3,
+   "dienTich": 22,
+   "giaThue": 3400000,
+   "tienCoc": 3400000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "tulanh",
+    "banlamviec",
+    "ghe"
+   ],
+   "moTa": "Căn phòng HNB302 tầng 3, rộng 22m², cửa sổ hướng Đông Nam, có gác lửng. Thuộc tòa Hanoi Central Thanh Xuân, 19 Nguyễn Trãi, Thanh Xuân, Thành phố Hà Nội.",
+   "toaNha": "HNB"
+  },
+  {
+   "maPhong": "HNB303",
+   "tang": 3,
+   "dienTich": 20,
+   "giaThue": 2450000,
+   "tienCoc": 2450000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "banlamviec"
+   ],
+   "moTa": "Căn phòng HNB303 tầng 3, rộng 20m², cửa sổ hướng Nam, thoáng mát, nhiều ánh sáng tự nhiên. Thuộc tòa Hanoi Central Thanh Xuân, 19 Nguyễn Trãi, Thanh Xuân, Thành phố Hà Nội.",
+   "toaNha": "HNB"
+  },
+  {
+   "maPhong": "HNB304",
+   "tang": 3,
+   "dienTich": 22,
+   "giaThue": 3450000,
+   "tienCoc": 3450000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "dieuhoa",
+    "banlamviec"
+   ],
+   "moTa": "Căn phòng HNB304 tầng 3, rộng 22m², cửa sổ hướng Đông, thoáng mát, nhiều ánh sáng tự nhiên, có gác lửng, yên tĩnh, ít ồn. Thuộc tòa Hanoi Central Thanh Xuân, 19 Nguyễn Trãi, Thanh Xuân, Thành phố Hà Nội.",
+   "toaNha": "HNB"
+  },
+  {
+   "maPhong": "HNB305",
+   "tang": 3,
+   "dienTich": 20,
+   "giaThue": 2550000,
+   "tienCoc": 2550000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "giuong",
+    "tuquanao",
+    "banlamviec",
+    "ghe"
+   ],
+   "moTa": "Phòng trọ HNB305 tầng 3, rộng 20m², cửa sổ hướng Tây Bắc. Thuộc tòa Hanoi Central Thanh Xuân, 19 Nguyễn Trãi, Thanh Xuân, Thành phố Hà Nội.",
+   "toaNha": "HNB"
+  },
+  {
+   "maPhong": "HNB306",
+   "tang": 3,
+   "dienTich": 28,
+   "giaThue": 3650000,
+   "tienCoc": 3650000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa"
+   ],
+   "moTa": "Phòng HNB306 tầng 3, rộng 28m², cửa sổ hướng Bắc. Thuộc tòa Hanoi Central Thanh Xuân, 19 Nguyễn Trãi, Thanh Xuân, Thành phố Hà Nội.",
+   "toaNha": "HNB"
+  },
+  {
+   "maPhong": "HNC101",
+   "tang": 1,
+   "dienTich": 17,
+   "giaThue": 1850000,
+   "tienCoc": 1850000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa"
+   ],
+   "moTa": "Phòng trọ HNC101 tầng 1, rộng 17m², cửa sổ hướng Tây Nam, khu vệ sinh khép kín. Thuộc tòa Lotus Home Hà Đông, 305 Quang Trung, Hà Đông, Thành phố Hà Nội.",
+   "toaNha": "HNC"
+  },
+  {
+   "maPhong": "HNC102",
+   "tang": 1,
+   "dienTich": 21,
+   "giaThue": 1900000,
+   "tienCoc": 1900000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao"
+   ],
+   "moTa": "Phòng trọ HNC102 tầng 1, rộng 21m², cửa sổ hướng Tây, có ban công riêng, gần cổng, tiện dắt xe. Thuộc tòa Lotus Home Hà Đông, 305 Quang Trung, Hà Đông, Thành phố Hà Nội.",
+   "toaNha": "HNC"
+  },
+  {
+   "maPhong": "HNC103",
+   "tang": 1,
+   "dienTich": 26,
+   "giaThue": 2900000,
+   "tienCoc": 5800000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "giuong",
+    "maygiat",
+    "bep",
+    "noi",
+    "chen",
+    "bat"
+   ],
+   "moTa": "Căn phòng HNC103 tầng 1, rộng 26m², cửa sổ hướng Tây Nam, gần cổng, tiện dắt xe. Thuộc tòa Lotus Home Hà Đông, 305 Quang Trung, Hà Đông, Thành phố Hà Nội.",
+   "toaNha": "HNC"
+  },
+  {
+   "maPhong": "HNC104",
+   "tang": 1,
+   "dienTich": 17,
+   "giaThue": 2150000,
+   "tienCoc": 4300000,
+   "soNguoiToiDa": 1,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "tuquanao",
+    "dieuhoa",
+    "ghe"
+   ],
+   "moTa": "Phòng HNC104 tầng 1, rộng 17m², cửa sổ hướng Nam, thoáng mát, nhiều ánh sáng tự nhiên, gần cổng, tiện dắt xe. Thuộc tòa Lotus Home Hà Đông, 305 Quang Trung, Hà Đông, Thành phố Hà Nội.",
+   "toaNha": "HNC"
+  },
+  {
+   "maPhong": "HNC105",
+   "tang": 1,
+   "dienTich": 27,
+   "giaThue": 2800000,
+   "tienCoc": 2800000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "tivi"
+   ],
+   "moTa": "Căn phòng HNC105 tầng 1, rộng 27m², cửa sổ hướng Đông Bắc, gần cổng, tiện dắt xe. Thuộc tòa Lotus Home Hà Đông, 305 Quang Trung, Hà Đông, Thành phố Hà Nội.",
+   "toaNha": "HNC"
+  },
+  {
+   "maPhong": "HNC201",
+   "tang": 2,
+   "dienTich": 27,
+   "giaThue": 3300000,
+   "tienCoc": 3300000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "tulanh"
+   ],
+   "moTa": "Phòng trọ HNC201 tầng 2, rộng 27m², cửa sổ hướng Đông Bắc. Thuộc tòa Lotus Home Hà Đông, 305 Quang Trung, Hà Đông, Thành phố Hà Nội.",
+   "toaNha": "HNC"
+  },
+  {
+   "maPhong": "HNC202",
+   "tang": 2,
+   "dienTich": 28,
+   "giaThue": 3200000,
+   "tienCoc": 3200000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa"
+   ],
+   "moTa": "Căn phòng HNC202 tầng 2, rộng 28m², cửa sổ hướng Tây Nam. Thuộc tòa Lotus Home Hà Đông, 305 Quang Trung, Hà Đông, Thành phố Hà Nội.",
+   "toaNha": "HNC"
+  },
+  {
+   "maPhong": "HNC203",
+   "tang": 2,
+   "dienTich": 20,
+   "giaThue": 2500000,
+   "tienCoc": 5000000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "tuquanao",
+    "dieuhoa",
+    "ghe"
+   ],
+   "moTa": "Căn phòng HNC203 tầng 2, rộng 20m², cửa sổ hướng Nam, có gác lửng, khu vệ sinh khép kín. Thuộc tòa Lotus Home Hà Đông, 305 Quang Trung, Hà Đông, Thành phố Hà Nội.",
+   "toaNha": "HNC"
+  },
+  {
+   "maPhong": "HNC204",
+   "tang": 2,
+   "dienTich": 27,
+   "giaThue": 3050000,
+   "tienCoc": 6100000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "tulanh"
+   ],
+   "moTa": "Phòng trọ HNC204 tầng 2, rộng 27m², cửa sổ hướng Tây Nam. Thuộc tòa Lotus Home Hà Đông, 305 Quang Trung, Hà Đông, Thành phố Hà Nội.",
+   "toaNha": "HNC"
+  },
+  {
+   "maPhong": "HNC205",
+   "tang": 2,
+   "dienTich": 23,
+   "giaThue": 2650000,
+   "tienCoc": 2650000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "banlamviec"
+   ],
+   "moTa": "Căn phòng HNC205 tầng 2, rộng 23m², cửa sổ hướng Tây. Thuộc tòa Lotus Home Hà Đông, 305 Quang Trung, Hà Đông, Thành phố Hà Nội.",
+   "toaNha": "HNC"
+  },
+  {
+   "maPhong": "DNA101",
+   "tang": 1,
+   "dienTich": 35,
+   "giaThue": 3900000,
+   "tienCoc": 3900000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "tulanh",
+    "maygiat"
+   ],
+   "moTa": "Căn phòng DNA101 tầng 1, rộng 35m², cửa sổ hướng Đông Nam, có ban công riêng, thoáng mát, nhiều ánh sáng tự nhiên, gần cổng, tiện dắt xe. Thuộc tòa Blue Wave Hải Châu, 128 Nguyễn Văn Linh, Hải Châu, Thành phố Đà Nẵng.",
+   "toaNha": "DNA"
+  },
+  {
+   "maPhong": "DNA102",
+   "tang": 1,
+   "dienTich": 34,
+   "giaThue": 3950000,
+   "tienCoc": 7900000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao"
+   ],
+   "moTa": "Căn phòng DNA102 tầng 1, rộng 34m², cửa sổ hướng Tây Bắc. Thuộc tòa Blue Wave Hải Châu, 128 Nguyễn Văn Linh, Hải Châu, Thành phố Đà Nẵng.",
+   "toaNha": "DNA"
+  },
+  {
+   "maPhong": "DNA103",
+   "tang": 1,
+   "dienTich": 31,
+   "giaThue": 4100000,
+   "tienCoc": 4100000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "tulanh",
+    "banlamviec"
+   ],
+   "moTa": "Phòng DNA103 tầng 1, rộng 31m², cửa sổ hướng Đông, có ban công riêng, gần cổng, tiện dắt xe. Thuộc tòa Blue Wave Hải Châu, 128 Nguyễn Văn Linh, Hải Châu, Thành phố Đà Nẵng.",
+   "toaNha": "DNA"
+  },
+  {
+   "maPhong": "DNA104",
+   "tang": 1,
+   "dienTich": 26,
+   "giaThue": 3600000,
+   "tienCoc": 3600000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "ghe",
+    "tivi",
+    "bep"
+   ],
+   "moTa": "Căn phòng DNA104 tầng 1, rộng 26m², cửa sổ hướng Đông Bắc, có ban công riêng, gần cổng, tiện dắt xe. Thuộc tòa Blue Wave Hải Châu, 128 Nguyễn Văn Linh, Hải Châu, Thành phố Đà Nẵng.",
+   "toaNha": "DNA"
+  },
+  {
+   "maPhong": "DNA105",
+   "tang": 1,
+   "dienTich": 18,
+   "giaThue": 2450000,
+   "tienCoc": 4900000,
+   "soNguoiToiDa": 1,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "maygiat"
+   ],
+   "moTa": "Phòng DNA105 tầng 1, rộng 18m², cửa sổ hướng Đông Bắc, có gác lửng, khu vệ sinh khép kín, gần cổng, tiện dắt xe. Thuộc tòa Blue Wave Hải Châu, 128 Nguyễn Văn Linh, Hải Châu, Thành phố Đà Nẵng.",
+   "toaNha": "DNA"
+  },
+  {
+   "maPhong": "DNA201",
+   "tang": 2,
+   "dienTich": 33,
+   "giaThue": 3700000,
+   "tienCoc": 3700000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "tivi",
+    "bep"
+   ],
+   "moTa": "Phòng trọ DNA201 tầng 2, rộng 33m², cửa sổ hướng Bắc, thoáng mát, nhiều ánh sáng tự nhiên. Thuộc tòa Blue Wave Hải Châu, 128 Nguyễn Văn Linh, Hải Châu, Thành phố Đà Nẵng.",
+   "toaNha": "DNA"
+  },
+  {
+   "maPhong": "DNA202",
+   "tang": 2,
+   "dienTich": 30,
+   "giaThue": 3650000,
+   "tienCoc": 3650000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "tulanh",
+    "ghe",
+    "tivi"
+   ],
+   "moTa": "Phòng DNA202 tầng 2, rộng 30m², cửa sổ hướng Đông Bắc, có ban công riêng. Thuộc tòa Blue Wave Hải Châu, 128 Nguyễn Văn Linh, Hải Châu, Thành phố Đà Nẵng.",
+   "toaNha": "DNA"
+  },
+  {
+   "maPhong": "DNA203",
+   "tang": 2,
+   "dienTich": 23,
+   "giaThue": 3000000,
+   "tienCoc": 6000000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "tivi"
+   ],
+   "moTa": "Phòng DNA203 tầng 2, rộng 23m², cửa sổ hướng Đông Bắc, khu vệ sinh khép kín. Thuộc tòa Blue Wave Hải Châu, 128 Nguyễn Văn Linh, Hải Châu, Thành phố Đà Nẵng.",
+   "toaNha": "DNA"
+  },
+  {
+   "maPhong": "DNA204",
+   "tang": 2,
+   "dienTich": 26,
+   "giaThue": 3500000,
+   "tienCoc": 3500000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "dieuhoa",
+    "tulanh"
+   ],
+   "moTa": "Căn phòng DNA204 tầng 2, rộng 26m², cửa sổ hướng Tây. Thuộc tòa Blue Wave Hải Châu, 128 Nguyễn Văn Linh, Hải Châu, Thành phố Đà Nẵng.",
+   "toaNha": "DNA"
+  },
+  {
+   "maPhong": "DNA205",
+   "tang": 2,
+   "dienTich": 36,
+   "giaThue": 4500000,
+   "tienCoc": 4500000,
+   "soNguoiToiDa": 4,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "bep",
+    "bat"
+   ],
+   "moTa": "Phòng trọ DNA205 tầng 2, rộng 36m², cửa sổ hướng Tây, có ban công riêng, thoáng mát, nhiều ánh sáng tự nhiên. Thuộc tòa Blue Wave Hải Châu, 128 Nguyễn Văn Linh, Hải Châu, Thành phố Đà Nẵng.",
+   "toaNha": "DNA"
+  },
+  {
+   "maPhong": "DNA301",
+   "tang": 3,
+   "dienTich": 18,
+   "giaThue": 2500000,
+   "tienCoc": 2500000,
+   "soNguoiToiDa": 1,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "tulanh",
+    "ghe"
+   ],
+   "moTa": "Phòng DNA301 tầng 3, rộng 18m², cửa sổ hướng Bắc, yên tĩnh, ít ồn. Thuộc tòa Blue Wave Hải Châu, 128 Nguyễn Văn Linh, Hải Châu, Thành phố Đà Nẵng.",
+   "toaNha": "DNA"
+  },
+  {
+   "maPhong": "DNA302",
+   "tang": 3,
+   "dienTich": 18,
+   "giaThue": 2400000,
+   "tienCoc": 4800000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "tuquanao",
+    "dieuhoa",
+    "tulanh"
+   ],
+   "moTa": "Căn phòng DNA302 tầng 3, rộng 18m², cửa sổ hướng Đông Bắc, có ban công riêng. Thuộc tòa Blue Wave Hải Châu, 128 Nguyễn Văn Linh, Hải Châu, Thành phố Đà Nẵng.",
+   "toaNha": "DNA"
+  },
+  {
+   "maPhong": "DNA303",
+   "tang": 3,
+   "dienTich": 24,
+   "giaThue": 3050000,
+   "tienCoc": 3050000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "banlamviec",
+    "bep",
+    "noi"
+   ],
+   "moTa": "Căn phòng DNA303 tầng 3, rộng 24m², cửa sổ hướng Tây Bắc, yên tĩnh, ít ồn. Thuộc tòa Blue Wave Hải Châu, 128 Nguyễn Văn Linh, Hải Châu, Thành phố Đà Nẵng.",
+   "toaNha": "DNA"
+  },
+  {
+   "maPhong": "DNA304",
+   "tang": 3,
+   "dienTich": 35,
+   "giaThue": 4800000,
+   "tienCoc": 9600000,
+   "soNguoiToiDa": 4,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "tulanh",
+    "maygiat"
+   ],
+   "moTa": "Phòng DNA304 tầng 3, rộng 35m², cửa sổ hướng Đông Bắc, thoáng mát, nhiều ánh sáng tự nhiên, khu vệ sinh khép kín, yên tĩnh, ít ồn. Thuộc tòa Blue Wave Hải Châu, 128 Nguyễn Văn Linh, Hải Châu, Thành phố Đà Nẵng.",
+   "toaNha": "DNA"
+  },
+  {
+   "maPhong": "DNA305",
+   "tang": 3,
+   "dienTich": 26,
+   "giaThue": 3550000,
+   "tienCoc": 3550000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "banlamviec",
+    "maygiat",
+    "bep",
+    "bat"
+   ],
+   "moTa": "Căn phòng DNA305 tầng 3, rộng 26m², cửa sổ hướng Đông Bắc, có ban công riêng, khu vệ sinh khép kín. Thuộc tòa Blue Wave Hải Châu, 128 Nguyễn Văn Linh, Hải Châu, Thành phố Đà Nẵng.",
+   "toaNha": "DNA"
+  },
+  {
+   "maPhong": "DNA401",
+   "tang": 4,
+   "dienTich": 25,
+   "giaThue": 3300000,
+   "tienCoc": 3300000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "giuong",
+    "tuquanao",
+    "tulanh",
+    "banlamviec",
+    "bep"
+   ],
+   "moTa": "Phòng DNA401 tầng 4, rộng 25m², cửa sổ hướng Bắc, khu vệ sinh khép kín. Thuộc tòa Blue Wave Hải Châu, 128 Nguyễn Văn Linh, Hải Châu, Thành phố Đà Nẵng.",
+   "toaNha": "DNA"
+  },
+  {
+   "maPhong": "DNA402",
+   "tang": 4,
+   "dienTich": 25,
+   "giaThue": 3400000,
+   "tienCoc": 3400000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "tulanh"
+   ],
+   "moTa": "Phòng trọ DNA402 tầng 4, rộng 25m², cửa sổ hướng Nam, khu vệ sinh khép kín. Thuộc tòa Blue Wave Hải Châu, 128 Nguyễn Văn Linh, Hải Châu, Thành phố Đà Nẵng.",
+   "toaNha": "DNA"
+  },
+  {
+   "maPhong": "DNA403",
+   "tang": 4,
+   "dienTich": 32,
+   "giaThue": 4550000,
+   "tienCoc": 4550000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "tulanh",
+    "ghe",
+    "maygiat",
+    "bep",
+    "noi",
+    "chen",
+    "bat"
+   ],
+   "moTa": "Căn phòng DNA403 tầng 4, rộng 32m², cửa sổ hướng Tây, có ban công riêng, thoáng mát, nhiều ánh sáng tự nhiên, yên tĩnh, ít ồn. Thuộc tòa Blue Wave Hải Châu, 128 Nguyễn Văn Linh, Hải Châu, Thành phố Đà Nẵng.",
+   "toaNha": "DNA"
+  },
+  {
+   "maPhong": "DNA404",
+   "tang": 4,
+   "dienTich": 30,
+   "giaThue": 4200000,
+   "tienCoc": 4200000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "tulanh",
+    "maygiat",
+    "bep",
+    "noi"
+   ],
+   "moTa": "Căn phòng DNA404 tầng 4, rộng 30m², cửa sổ hướng Nam, khu vệ sinh khép kín, yên tĩnh, ít ồn. Thuộc tòa Blue Wave Hải Châu, 128 Nguyễn Văn Linh, Hải Châu, Thành phố Đà Nẵng.",
+   "toaNha": "DNA"
+  },
+  {
+   "maPhong": "DNA405",
+   "tang": 4,
+   "dienTich": 34,
+   "giaThue": 4750000,
+   "tienCoc": 4750000,
+   "soNguoiToiDa": 4,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "tuquanao",
+    "dieuhoa"
+   ],
+   "moTa": "Căn phòng DNA405 tầng 4, rộng 34m², cửa sổ hướng Tây Bắc, thoáng mát, nhiều ánh sáng tự nhiên, yên tĩnh, ít ồn. Thuộc tòa Blue Wave Hải Châu, 128 Nguyễn Văn Linh, Hải Châu, Thành phố Đà Nẵng.",
+   "toaNha": "DNA"
+  },
+  {
+   "maPhong": "DNB101",
+   "tang": 1,
+   "dienTich": 24,
+   "giaThue": 3550000,
+   "tienCoc": 7100000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "tuquanao",
+    "maygiat"
+   ],
+   "moTa": "Căn phòng DNB101 tầng 1, rộng 24m², cửa sổ hướng Nam, thoáng mát, nhiều ánh sáng tự nhiên, khu vệ sinh khép kín, gần cổng, tiện dắt xe. Thuộc tòa Sea View Sơn Trà, 56 Võ Nguyên Giáp, Sơn Trà, Thành phố Đà Nẵng.",
+   "toaNha": "DNB"
+  },
+  {
+   "maPhong": "DNB102",
+   "tang": 1,
+   "dienTich": 33,
+   "giaThue": 4400000,
+   "tienCoc": 4400000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "bep",
+    "chen",
+    "bat"
+   ],
+   "moTa": "Căn phòng DNB102 tầng 1, rộng 33m², cửa sổ hướng Đông Nam, thoáng mát, nhiều ánh sáng tự nhiên, gần cổng, tiện dắt xe. Thuộc tòa Sea View Sơn Trà, 56 Võ Nguyên Giáp, Sơn Trà, Thành phố Đà Nẵng.",
+   "toaNha": "DNB"
+  },
+  {
+   "maPhong": "DNB103",
+   "tang": 1,
+   "dienTich": 30,
+   "giaThue": 4350000,
+   "tienCoc": 4350000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "maygiat",
+    "bep",
+    "chen",
+    "bat"
+   ],
+   "moTa": "Phòng trọ DNB103 tầng 1, rộng 30m², cửa sổ hướng Đông Nam, khu vệ sinh khép kín, gần cổng, tiện dắt xe. Thuộc tòa Sea View Sơn Trà, 56 Võ Nguyên Giáp, Sơn Trà, Thành phố Đà Nẵng.",
+   "toaNha": "DNB"
+  },
+  {
+   "maPhong": "DNB104",
+   "tang": 1,
+   "dienTich": 35,
+   "giaThue": 4900000,
+   "tienCoc": 9800000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "tulanh",
+    "ghe",
+    "tivi",
+    "maygiat",
+    "bep",
+    "chen"
+   ],
+   "moTa": "Phòng trọ DNB104 tầng 1, rộng 35m², cửa sổ hướng Nam, khu vệ sinh khép kín, gần cổng, tiện dắt xe. Thuộc tòa Sea View Sơn Trà, 56 Võ Nguyên Giáp, Sơn Trà, Thành phố Đà Nẵng.",
+   "toaNha": "DNB"
+  },
+  {
+   "maPhong": "DNB105",
+   "tang": 1,
+   "dienTich": 25,
+   "giaThue": 3900000,
+   "tienCoc": 3900000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "ghe",
+    "bep",
+    "noi",
+    "bat"
+   ],
+   "moTa": "Phòng trọ DNB105 tầng 1, rộng 25m², cửa sổ hướng Nam, có ban công riêng, khu vệ sinh khép kín. Thuộc tòa Sea View Sơn Trà, 56 Võ Nguyên Giáp, Sơn Trà, Thành phố Đà Nẵng.",
+   "toaNha": "DNB"
+  },
+  {
+   "maPhong": "DNB106",
+   "tang": 1,
+   "dienTich": 30,
+   "giaThue": 4250000,
+   "tienCoc": 8500000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "tulanh",
+    "bep",
+    "noi",
+    "bat"
+   ],
+   "moTa": "Phòng DNB106 tầng 1, rộng 30m², cửa sổ hướng Tây Nam. Thuộc tòa Sea View Sơn Trà, 56 Võ Nguyên Giáp, Sơn Trà, Thành phố Đà Nẵng.",
+   "toaNha": "DNB"
+  },
+  {
+   "maPhong": "DNB201",
+   "tang": 2,
+   "dienTich": 23,
+   "giaThue": 3450000,
+   "tienCoc": 3450000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "tulanh"
+   ],
+   "moTa": "Phòng DNB201 tầng 2, rộng 23m², cửa sổ hướng Tây Nam, khu vệ sinh khép kín. Thuộc tòa Sea View Sơn Trà, 56 Võ Nguyên Giáp, Sơn Trà, Thành phố Đà Nẵng.",
+   "toaNha": "DNB"
+  },
+  {
+   "maPhong": "DNB202",
+   "tang": 2,
+   "dienTich": 35,
+   "giaThue": 5300000,
+   "tienCoc": 10600000,
+   "soNguoiToiDa": 4,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "tulanh",
+    "ghe"
+   ],
+   "moTa": "Phòng DNB202 tầng 2, rộng 35m², cửa sổ hướng Đông Nam, thoáng mát, nhiều ánh sáng tự nhiên. Thuộc tòa Sea View Sơn Trà, 56 Võ Nguyên Giáp, Sơn Trà, Thành phố Đà Nẵng.",
+   "toaNha": "DNB"
+  },
+  {
+   "maPhong": "DNB203",
+   "tang": 2,
+   "dienTich": 34,
+   "giaThue": 5000000,
+   "tienCoc": 5000000,
+   "soNguoiToiDa": 4,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "tulanh",
+    "maygiat",
+    "bep",
+    "noi",
+    "chen"
+   ],
+   "moTa": "Phòng trọ DNB203 tầng 2, rộng 34m², cửa sổ hướng Tây Nam, thoáng mát, nhiều ánh sáng tự nhiên. Thuộc tòa Sea View Sơn Trà, 56 Võ Nguyên Giáp, Sơn Trà, Thành phố Đà Nẵng.",
+   "toaNha": "DNB"
+  },
+  {
+   "maPhong": "DNB204",
+   "tang": 2,
+   "dienTich": 30,
+   "giaThue": 4150000,
+   "tienCoc": 8300000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "ghe",
+    "tivi"
+   ],
+   "moTa": "Phòng DNB204 tầng 2, rộng 30m², cửa sổ hướng Đông. Thuộc tòa Sea View Sơn Trà, 56 Võ Nguyên Giáp, Sơn Trà, Thành phố Đà Nẵng.",
+   "toaNha": "DNB"
+  },
+  {
+   "maPhong": "DNB205",
+   "tang": 2,
+   "dienTich": 34,
+   "giaThue": 5400000,
+   "tienCoc": 10800000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "dieuhoa",
+    "tivi",
+    "bep",
+    "chen",
+    "bat"
+   ],
+   "moTa": "Căn phòng DNB205 tầng 2, rộng 34m², cửa sổ hướng Đông Nam, có ban công riêng, thoáng mát, nhiều ánh sáng tự nhiên. Thuộc tòa Sea View Sơn Trà, 56 Võ Nguyên Giáp, Sơn Trà, Thành phố Đà Nẵng.",
+   "toaNha": "DNB"
+  },
+  {
+   "maPhong": "DNB206",
+   "tang": 2,
+   "dienTich": 28,
+   "giaThue": 3900000,
+   "tienCoc": 3900000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao"
+   ],
+   "moTa": "Căn phòng DNB206 tầng 2, rộng 28m², cửa sổ hướng Bắc, có ban công riêng. Thuộc tòa Sea View Sơn Trà, 56 Võ Nguyên Giáp, Sơn Trà, Thành phố Đà Nẵng.",
+   "toaNha": "DNB"
+  },
+  {
+   "maPhong": "DNB301",
+   "tang": 3,
+   "dienTich": 37,
+   "giaThue": 5800000,
+   "tienCoc": 5800000,
+   "soNguoiToiDa": 4,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "tulanh",
+    "bep",
+    "noi",
+    "bat"
+   ],
+   "moTa": "Phòng trọ DNB301 tầng 3, rộng 37m², cửa sổ hướng Tây Nam, thoáng mát, nhiều ánh sáng tự nhiên, khu vệ sinh khép kín, yên tĩnh, ít ồn. Thuộc tòa Sea View Sơn Trà, 56 Võ Nguyên Giáp, Sơn Trà, Thành phố Đà Nẵng.",
+   "toaNha": "DNB"
+  },
+  {
+   "maPhong": "DNB302",
+   "tang": 3,
+   "dienTich": 26,
+   "giaThue": 4100000,
+   "tienCoc": 8200000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "tulanh",
+    "ghe"
+   ],
+   "moTa": "Căn phòng DNB302 tầng 3, rộng 26m², cửa sổ hướng Đông, có ban công riêng, yên tĩnh, ít ồn. Thuộc tòa Sea View Sơn Trà, 56 Võ Nguyên Giáp, Sơn Trà, Thành phố Đà Nẵng.",
+   "toaNha": "DNB"
+  },
+  {
+   "maPhong": "DNB303",
+   "tang": 3,
+   "dienTich": 40,
+   "giaThue": 5750000,
+   "tienCoc": 5750000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "wifi",
+    "tuquanao",
+    "tulanh",
+    "bep",
+    "noi"
+   ],
+   "moTa": "Phòng DNB303 tầng 3, rộng 40m², cửa sổ hướng Đông Bắc, khu vệ sinh khép kín. Thuộc tòa Sea View Sơn Trà, 56 Võ Nguyên Giáp, Sơn Trà, Thành phố Đà Nẵng.",
+   "toaNha": "DNB"
+  },
+  {
+   "maPhong": "DNB304",
+   "tang": 3,
+   "dienTich": 35,
+   "giaThue": 6000000,
+   "tienCoc": 12000000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "wifi",
+    "tuquanao",
+    "dieuhoa",
+    "tulanh",
+    "banlamviec",
+    "bep"
+   ],
+   "moTa": "Căn phòng DNB304 tầng 3, rộng 35m², cửa sổ hướng Tây Bắc, khu vệ sinh khép kín. Thuộc tòa Sea View Sơn Trà, 56 Võ Nguyên Giáp, Sơn Trà, Thành phố Đà Nẵng.",
+   "toaNha": "DNB"
+  },
+  {
+   "maPhong": "DNB305",
+   "tang": 3,
+   "dienTich": 25,
+   "giaThue": 4350000,
+   "tienCoc": 4350000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "banlamviec",
+    "bep",
+    "noi",
+    "bat"
+   ],
+   "moTa": "Căn phòng DNB305 tầng 3, rộng 25m², cửa sổ hướng Nam, có ban công riêng, thoáng mát, nhiều ánh sáng tự nhiên. Thuộc tòa Sea View Sơn Trà, 56 Võ Nguyên Giáp, Sơn Trà, Thành phố Đà Nẵng.",
+   "toaNha": "DNB"
+  },
+  {
+   "maPhong": "DNB306",
+   "tang": 3,
+   "dienTich": 35,
+   "giaThue": 5500000,
+   "tienCoc": 5500000,
+   "soNguoiToiDa": 4,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "tulanh"
+   ],
+   "moTa": "Phòng trọ DNB306 tầng 3, rộng 35m², cửa sổ hướng Đông. Thuộc tòa Sea View Sơn Trà, 56 Võ Nguyên Giáp, Sơn Trà, Thành phố Đà Nẵng.",
+   "toaNha": "DNB"
+  },
+  {
+   "maPhong": "DNC101",
+   "tang": 1,
+   "dienTich": 19,
+   "giaThue": 2050000,
+   "tienCoc": 2050000,
+   "soNguoiToiDa": 1,
+   "tienNghi": [
+    "wifi",
+    "giuong",
+    "dieuhoa",
+    "banlamviec"
+   ],
+   "moTa": "Căn phòng DNC101 tầng 1, rộng 19m², cửa sổ hướng Tây Nam, thoáng mát, nhiều ánh sáng tự nhiên, có gác lửng, khu vệ sinh khép kín, gần cổng, tiện dắt xe. Thuộc tòa Marble Mountain Home, 34 Lê Văn Hiến, Ngũ Hành Sơn, Thành phố Đà Nẵng.",
+   "toaNha": "DNC"
+  },
+  {
+   "maPhong": "DNC102",
+   "tang": 1,
+   "dienTich": 28,
+   "giaThue": 2800000,
+   "tienCoc": 2800000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tulanh"
+   ],
+   "moTa": "Phòng DNC102 tầng 1, rộng 28m², cửa sổ hướng Đông. Thuộc tòa Marble Mountain Home, 34 Lê Văn Hiến, Ngũ Hành Sơn, Thành phố Đà Nẵng.",
+   "toaNha": "DNC"
+  },
+  {
+   "maPhong": "DNC103",
+   "tang": 1,
+   "dienTich": 25,
+   "giaThue": 2700000,
+   "tienCoc": 2700000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "bep",
+    "noi",
+    "chen",
+    "bat"
+   ],
+   "moTa": "Phòng DNC103 tầng 1, rộng 25m², cửa sổ hướng Đông Nam, có ban công riêng, thoáng mát, nhiều ánh sáng tự nhiên, khu vệ sinh khép kín. Thuộc tòa Marble Mountain Home, 34 Lê Văn Hiến, Ngũ Hành Sơn, Thành phố Đà Nẵng.",
+   "toaNha": "DNC"
+  },
+  {
+   "maPhong": "DNC104",
+   "tang": 1,
+   "dienTich": 25,
+   "giaThue": 2800000,
+   "tienCoc": 5600000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "tulanh"
+   ],
+   "moTa": "Căn phòng DNC104 tầng 1, rộng 25m², cửa sổ hướng Nam, có ban công riêng. Thuộc tòa Marble Mountain Home, 34 Lê Văn Hiến, Ngũ Hành Sơn, Thành phố Đà Nẵng.",
+   "toaNha": "DNC"
+  },
+  {
+   "maPhong": "DNC201",
+   "tang": 2,
+   "dienTich": 16,
+   "giaThue": 2200000,
+   "tienCoc": 2200000,
+   "soNguoiToiDa": 1,
+   "tienNghi": [
+    "wifi",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "tulanh",
+    "banlamviec",
+    "ghe"
+   ],
+   "moTa": "Phòng DNC201 tầng 2, rộng 16m², cửa sổ hướng Nam, có ban công riêng, có gác lửng, khu vệ sinh khép kín. Thuộc tòa Marble Mountain Home, 34 Lê Văn Hiến, Ngũ Hành Sơn, Thành phố Đà Nẵng.",
+   "toaNha": "DNC"
+  },
+  {
+   "maPhong": "DNC202",
+   "tang": 2,
+   "dienTich": 30,
+   "giaThue": 3050000,
+   "tienCoc": 6100000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "bep",
+    "chen"
+   ],
+   "moTa": "Phòng DNC202 tầng 2, rộng 30m², cửa sổ hướng Đông Bắc, khu vệ sinh khép kín. Thuộc tòa Marble Mountain Home, 34 Lê Văn Hiến, Ngũ Hành Sơn, Thành phố Đà Nẵng.",
+   "toaNha": "DNC"
+  },
+  {
+   "maPhong": "DNC203",
+   "tang": 2,
+   "dienTich": 20,
+   "giaThue": 1900000,
+   "tienCoc": 1900000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "giuong",
+    "tuquanao"
+   ],
+   "moTa": "Phòng trọ DNC203 tầng 2, rộng 20m², cửa sổ hướng Tây, có gác lửng, khu vệ sinh khép kín. Thuộc tòa Marble Mountain Home, 34 Lê Văn Hiến, Ngũ Hành Sơn, Thành phố Đà Nẵng.",
+   "toaNha": "DNC"
+  },
+  {
+   "maPhong": "DNC204",
+   "tang": 2,
+   "dienTich": 17,
+   "giaThue": 2300000,
+   "tienCoc": 4600000,
+   "soNguoiToiDa": 1,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "ghe",
+    "maygiat"
+   ],
+   "moTa": "Căn phòng DNC204 tầng 2, rộng 17m², cửa sổ hướng Đông, có ban công riêng, khu vệ sinh khép kín. Thuộc tòa Marble Mountain Home, 34 Lê Văn Hiến, Ngũ Hành Sơn, Thành phố Đà Nẵng.",
+   "toaNha": "DNC"
+  },
+  {
+   "maPhong": "DNC301",
+   "tang": 3,
+   "dienTich": 29,
+   "giaThue": 3250000,
+   "tienCoc": 3250000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "bep",
+    "chen",
+    "bat"
+   ],
+   "moTa": "Căn phòng DNC301 tầng 3, rộng 29m², cửa sổ hướng Đông Bắc, có ban công riêng. Thuộc tòa Marble Mountain Home, 34 Lê Văn Hiến, Ngũ Hành Sơn, Thành phố Đà Nẵng.",
+   "toaNha": "DNC"
+  },
+  {
+   "maPhong": "DNC302",
+   "tang": 3,
+   "dienTich": 16,
+   "giaThue": 1650000,
+   "tienCoc": 1650000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "tulanh"
+   ],
+   "moTa": "Căn phòng DNC302 tầng 3, rộng 16m², cửa sổ hướng Tây, có gác lửng. Thuộc tòa Marble Mountain Home, 34 Lê Văn Hiến, Ngũ Hành Sơn, Thành phố Đà Nẵng.",
+   "toaNha": "DNC"
+  },
+  {
+   "maPhong": "DNC303",
+   "tang": 3,
+   "dienTich": 25,
+   "giaThue": 2450000,
+   "tienCoc": 2450000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "tulanh",
+    "ghe"
+   ],
+   "moTa": "Phòng trọ DNC303 tầng 3, rộng 25m², cửa sổ hướng Tây, khu vệ sinh khép kín, yên tĩnh, ít ồn. Thuộc tòa Marble Mountain Home, 34 Lê Văn Hiến, Ngũ Hành Sơn, Thành phố Đà Nẵng.",
+   "toaNha": "DNC"
+  },
+  {
+   "maPhong": "DNC304",
+   "tang": 3,
+   "dienTich": 18,
+   "giaThue": 2250000,
+   "tienCoc": 2250000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "dieuhoa",
+    "banlamviec"
+   ],
+   "moTa": "Phòng trọ DNC304 tầng 3, rộng 18m², cửa sổ hướng Nam, yên tĩnh, ít ồn. Thuộc tòa Marble Mountain Home, 34 Lê Văn Hiến, Ngũ Hành Sơn, Thành phố Đà Nẵng.",
+   "toaNha": "DNC"
+  },
+  {
+   "maPhong": "HPA101",
+   "tang": 1,
+   "dienTich": 26,
+   "giaThue": 2600000,
+   "tienCoc": 2600000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "bep",
+    "noi",
+    "chen",
+    "bat"
+   ],
+   "moTa": "Phòng HPA101 tầng 1, rộng 26m², cửa sổ hướng Tây, khu vệ sinh khép kín. Thuộc tòa Port City Lê Chân, 97 Tô Hiệu, Lê Chân, Thành phố Hải Phòng.",
+   "toaNha": "HPA"
+  },
+  {
+   "maPhong": "HPA102",
+   "tang": 1,
+   "dienTich": 31,
+   "giaThue": 2750000,
+   "tienCoc": 5500000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "tuquanao",
+    "tulanh",
+    "ghe",
+    "bep",
+    "bat"
+   ],
+   "moTa": "Phòng trọ HPA102 tầng 1, rộng 31m², cửa sổ hướng Đông Nam, có ban công riêng, gần cổng, tiện dắt xe. Thuộc tòa Port City Lê Chân, 97 Tô Hiệu, Lê Chân, Thành phố Hải Phòng.",
+   "toaNha": "HPA"
+  },
+  {
+   "maPhong": "HPA103",
+   "tang": 1,
+   "dienTich": 23,
+   "giaThue": 2000000,
+   "tienCoc": 4000000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "banlamviec",
+    "ghe"
+   ],
+   "moTa": "Căn phòng HPA103 tầng 1, rộng 23m², cửa sổ hướng Đông Nam, có ban công riêng. Thuộc tòa Port City Lê Chân, 97 Tô Hiệu, Lê Chân, Thành phố Hải Phòng.",
+   "toaNha": "HPA"
+  },
+  {
+   "maPhong": "HPA104",
+   "tang": 1,
+   "dienTich": 16,
+   "giaThue": 1750000,
+   "tienCoc": 3500000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "tulanh",
+    "maygiat"
+   ],
+   "moTa": "Phòng HPA104 tầng 1, rộng 16m², cửa sổ hướng Tây Bắc, có ban công riêng, khu vệ sinh khép kín. Thuộc tòa Port City Lê Chân, 97 Tô Hiệu, Lê Chân, Thành phố Hải Phòng.",
+   "toaNha": "HPA"
+  },
+  {
+   "maPhong": "HPA105",
+   "tang": 1,
+   "dienTich": 25,
+   "giaThue": 2350000,
+   "tienCoc": 2350000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa"
+   ],
+   "moTa": "Căn phòng HPA105 tầng 1, rộng 25m², cửa sổ hướng Đông. Thuộc tòa Port City Lê Chân, 97 Tô Hiệu, Lê Chân, Thành phố Hải Phòng.",
+   "toaNha": "HPA"
+  },
+  {
+   "maPhong": "HPA106",
+   "tang": 1,
+   "dienTich": 24,
+   "giaThue": 2400000,
+   "tienCoc": 2400000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tulanh",
+    "maygiat"
+   ],
+   "moTa": "Phòng HPA106 tầng 1, rộng 24m², cửa sổ hướng Bắc. Thuộc tòa Port City Lê Chân, 97 Tô Hiệu, Lê Chân, Thành phố Hải Phòng.",
+   "toaNha": "HPA"
+  },
+  {
+   "maPhong": "HPA107",
+   "tang": 1,
+   "dienTich": 23,
+   "giaThue": 1850000,
+   "tienCoc": 1850000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao"
+   ],
+   "moTa": "Phòng trọ HPA107 tầng 1, rộng 23m², cửa sổ hướng Tây Nam, gần cổng, tiện dắt xe. Thuộc tòa Port City Lê Chân, 97 Tô Hiệu, Lê Chân, Thành phố Hải Phòng.",
+   "toaNha": "HPA"
+  },
+  {
+   "maPhong": "HPA201",
+   "tang": 2,
+   "dienTich": 28,
+   "giaThue": 2900000,
+   "tienCoc": 5800000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "tulanh",
+    "maygiat",
+    "bep",
+    "chen",
+    "bat"
+   ],
+   "moTa": "Phòng HPA201 tầng 2, rộng 28m², cửa sổ hướng Bắc, có ban công riêng. Thuộc tòa Port City Lê Chân, 97 Tô Hiệu, Lê Chân, Thành phố Hải Phòng.",
+   "toaNha": "HPA"
+  },
+  {
+   "maPhong": "HPA202",
+   "tang": 2,
+   "dienTich": 30,
+   "giaThue": 3450000,
+   "tienCoc": 6900000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "tuquanao",
+    "dieuhoa",
+    "bep",
+    "chen"
+   ],
+   "moTa": "Phòng HPA202 tầng 2, rộng 30m², cửa sổ hướng Đông Nam, khu vệ sinh khép kín. Thuộc tòa Port City Lê Chân, 97 Tô Hiệu, Lê Chân, Thành phố Hải Phòng.",
+   "toaNha": "HPA"
+  },
+  {
+   "maPhong": "HPA203",
+   "tang": 2,
+   "dienTich": 23,
+   "giaThue": 2200000,
+   "tienCoc": 2200000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "tulanh",
+    "banlamviec",
+    "ghe",
+    "tivi"
+   ],
+   "moTa": "Phòng trọ HPA203 tầng 2, rộng 23m², cửa sổ hướng Nam, có ban công riêng, khu vệ sinh khép kín. Thuộc tòa Port City Lê Chân, 97 Tô Hiệu, Lê Chân, Thành phố Hải Phòng.",
+   "toaNha": "HPA"
+  },
+  {
+   "maPhong": "HPA204",
+   "tang": 2,
+   "dienTich": 22,
+   "giaThue": 2000000,
+   "tienCoc": 4000000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "nonglanh",
+    "giuong",
+    "tivi"
+   ],
+   "moTa": "Phòng HPA204 tầng 2, rộng 22m², cửa sổ hướng Tây, có gác lửng, khu vệ sinh khép kín. Thuộc tòa Port City Lê Chân, 97 Tô Hiệu, Lê Chân, Thành phố Hải Phòng.",
+   "toaNha": "HPA"
+  },
+  {
+   "maPhong": "HPA205",
+   "tang": 2,
+   "dienTich": 26,
+   "giaThue": 2450000,
+   "tienCoc": 2450000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao"
+   ],
+   "moTa": "Phòng trọ HPA205 tầng 2, rộng 26m², cửa sổ hướng Đông Nam, có ban công riêng, khu vệ sinh khép kín. Thuộc tòa Port City Lê Chân, 97 Tô Hiệu, Lê Chân, Thành phố Hải Phòng.",
+   "toaNha": "HPA"
+  },
+  {
+   "maPhong": "HPA206",
+   "tang": 2,
+   "dienTich": 29,
+   "giaThue": 3500000,
+   "tienCoc": 7000000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "dieuhoa",
+    "tivi",
+    "bep",
+    "bat"
+   ],
+   "moTa": "Phòng trọ HPA206 tầng 2, rộng 29m², cửa sổ hướng Đông Nam, có ban công riêng, khu vệ sinh khép kín. Thuộc tòa Port City Lê Chân, 97 Tô Hiệu, Lê Chân, Thành phố Hải Phòng.",
+   "toaNha": "HPA"
+  },
+  {
+   "maPhong": "HPA207",
+   "tang": 2,
+   "dienTich": 20,
+   "giaThue": 2250000,
+   "tienCoc": 4500000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "dieuhoa",
+    "tulanh",
+    "banlamviec",
+    "tivi"
+   ],
+   "moTa": "Phòng trọ HPA207 tầng 2, rộng 20m², cửa sổ hướng Nam, khu vệ sinh khép kín. Thuộc tòa Port City Lê Chân, 97 Tô Hiệu, Lê Chân, Thành phố Hải Phòng.",
+   "toaNha": "HPA"
+  },
+  {
+   "maPhong": "CTA101",
+   "tang": 1,
+   "dienTich": 28,
+   "giaThue": 2300000,
+   "tienCoc": 2300000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "ghe"
+   ],
+   "moTa": "Căn phòng CTA101 tầng 1, rộng 28m², cửa sổ hướng Tây Nam, thoáng mát, nhiều ánh sáng tự nhiên. Thuộc tòa Mekong Riverside Ninh Kiều, 210 3 Tháng 2, Ninh Kiều, Thành phố Cần Thơ.",
+   "toaNha": "CTA"
+  },
+  {
+   "maPhong": "CTA102",
+   "tang": 1,
+   "dienTich": 22,
+   "giaThue": 2200000,
+   "tienCoc": 2200000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "dieuhoa"
+   ],
+   "moTa": "Phòng CTA102 tầng 1, rộng 22m², cửa sổ hướng Tây Bắc, thoáng mát, nhiều ánh sáng tự nhiên, khu vệ sinh khép kín. Thuộc tòa Mekong Riverside Ninh Kiều, 210 3 Tháng 2, Ninh Kiều, Thành phố Cần Thơ.",
+   "toaNha": "CTA"
+  },
+  {
+   "maPhong": "CTA103",
+   "tang": 1,
+   "dienTich": 18,
+   "giaThue": 1600000,
+   "tienCoc": 1600000,
+   "soNguoiToiDa": 1,
+   "tienNghi": [
+    "wifi",
+    "giuong",
+    "tuquanao",
+    "maygiat"
+   ],
+   "moTa": "Phòng trọ CTA103 tầng 1, rộng 18m², cửa sổ hướng Tây Nam, thoáng mát, nhiều ánh sáng tự nhiên, khu vệ sinh khép kín, gần cổng, tiện dắt xe. Thuộc tòa Mekong Riverside Ninh Kiều, 210 3 Tháng 2, Ninh Kiều, Thành phố Cần Thơ.",
+   "toaNha": "CTA"
+  },
+  {
+   "maPhong": "CTA104",
+   "tang": 1,
+   "dienTich": 29,
+   "giaThue": 2500000,
+   "tienCoc": 5000000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tulanh"
+   ],
+   "moTa": "Căn phòng CTA104 tầng 1, rộng 29m², cửa sổ hướng Tây, có ban công riêng, gần cổng, tiện dắt xe. Thuộc tòa Mekong Riverside Ninh Kiều, 210 3 Tháng 2, Ninh Kiều, Thành phố Cần Thơ.",
+   "toaNha": "CTA"
+  },
+  {
+   "maPhong": "CTA201",
+   "tang": 2,
+   "dienTich": 27,
+   "giaThue": 2500000,
+   "tienCoc": 2500000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "bep"
+   ],
+   "moTa": "Phòng trọ CTA201 tầng 2, rộng 27m², cửa sổ hướng Nam, có ban công riêng, khu vệ sinh khép kín. Thuộc tòa Mekong Riverside Ninh Kiều, 210 3 Tháng 2, Ninh Kiều, Thành phố Cần Thơ.",
+   "toaNha": "CTA"
+  },
+  {
+   "maPhong": "CTA202",
+   "tang": 2,
+   "dienTich": 16,
+   "giaThue": 1800000,
+   "tienCoc": 1800000,
+   "soNguoiToiDa": 1,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "ghe",
+    "maygiat"
+   ],
+   "moTa": "Phòng CTA202 tầng 2, rộng 16m², cửa sổ hướng Bắc, có ban công riêng, thoáng mát, nhiều ánh sáng tự nhiên, khu vệ sinh khép kín. Thuộc tòa Mekong Riverside Ninh Kiều, 210 3 Tháng 2, Ninh Kiều, Thành phố Cần Thơ.",
+   "toaNha": "CTA"
+  },
+  {
+   "maPhong": "CTA203",
+   "tang": 2,
+   "dienTich": 23,
+   "giaThue": 2250000,
+   "tienCoc": 2250000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "tuquanao",
+    "banlamviec"
+   ],
+   "moTa": "Phòng trọ CTA203 tầng 2, rộng 23m², cửa sổ hướng Bắc, thoáng mát, nhiều ánh sáng tự nhiên, khu vệ sinh khép kín. Thuộc tòa Mekong Riverside Ninh Kiều, 210 3 Tháng 2, Ninh Kiều, Thành phố Cần Thơ.",
+   "toaNha": "CTA"
+  },
+  {
+   "maPhong": "CTA204",
+   "tang": 2,
+   "dienTich": 28,
+   "giaThue": 2800000,
+   "tienCoc": 5600000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "tulanh",
+    "banlamviec",
+    "tivi"
+   ],
+   "moTa": "Phòng CTA204 tầng 2, rộng 28m², cửa sổ hướng Đông, khu vệ sinh khép kín. Thuộc tòa Mekong Riverside Ninh Kiều, 210 3 Tháng 2, Ninh Kiều, Thành phố Cần Thơ.",
+   "toaNha": "CTA"
+  },
+  {
+   "maPhong": "CTA301",
+   "tang": 3,
+   "dienTich": 30,
+   "giaThue": 3250000,
+   "tienCoc": 3250000,
+   "soNguoiToiDa": 3,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "tuquanao",
+    "dieuhoa",
+    "tulanh",
+    "tivi"
+   ],
+   "moTa": "Phòng trọ CTA301 tầng 3, rộng 30m², cửa sổ hướng Tây, yên tĩnh, ít ồn. Thuộc tòa Mekong Riverside Ninh Kiều, 210 3 Tháng 2, Ninh Kiều, Thành phố Cần Thơ.",
+   "toaNha": "CTA"
+  },
+  {
+   "maPhong": "CTA302",
+   "tang": 3,
+   "dienTich": 17,
+   "giaThue": 2050000,
+   "tienCoc": 4100000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "giuong",
+    "dieuhoa",
+    "maygiat"
+   ],
+   "moTa": "Phòng trọ CTA302 tầng 3, rộng 17m², cửa sổ hướng Tây Nam, khu vệ sinh khép kín. Thuộc tòa Mekong Riverside Ninh Kiều, 210 3 Tháng 2, Ninh Kiều, Thành phố Cần Thơ.",
+   "toaNha": "CTA"
+  },
+  {
+   "maPhong": "CTA303",
+   "tang": 3,
+   "dienTich": 26,
+   "giaThue": 2900000,
+   "tienCoc": 5800000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "giuong",
+    "dieuhoa"
+   ],
+   "moTa": "Căn phòng CTA303 tầng 3, rộng 26m², cửa sổ hướng Tây, thoáng mát, nhiều ánh sáng tự nhiên, yên tĩnh, ít ồn. Thuộc tòa Mekong Riverside Ninh Kiều, 210 3 Tháng 2, Ninh Kiều, Thành phố Cần Thơ.",
+   "toaNha": "CTA"
+  },
+  {
+   "maPhong": "CTA304",
+   "tang": 3,
+   "dienTich": 20,
+   "giaThue": 1850000,
+   "tienCoc": 3700000,
+   "soNguoiToiDa": 2,
+   "tienNghi": [
+    "wifi",
+    "nonglanh",
+    "tuquanao",
+    "banlamviec",
+    "ghe"
+   ],
+   "moTa": "Phòng CTA304 tầng 3, rộng 20m², cửa sổ hướng Đông Bắc, có ban công riêng, có gác lửng, khu vệ sinh khép kín. Thuộc tòa Mekong Riverside Ninh Kiều, 210 3 Tháng 2, Ninh Kiều, Thành phố Cần Thơ.",
+   "toaNha": "CTA"
+  }
+ ]
+}
